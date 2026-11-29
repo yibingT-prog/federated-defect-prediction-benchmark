@@ -14,6 +14,8 @@ sys.path.insert(0,str(FROZEN))
 from common import ROOT,read,save,torch_save,fingerprint as frozen_fingerprint,load_data,predict
 from methods import fed_round,teacher_weights
 from artifacts import input_manifest, code_state, extra_metrics, manifest
+from configs import CONFIGS
+from storage import save, torch_save
 
 def fingerprint():
     h=hashlib.sha256(frozen_fingerprint().encode())
@@ -49,7 +51,7 @@ def cosine_weights(clients,public):
 
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--method',required=True,choices=['feddp','fedavg_lr','feddp_uniform_teacher']);ap.add_argument('--config-id',default='base',choices=['base','distill_epochs_5']);ap.add_argument('--attempt',default='attempt-01');ap.add_argument('--target',required=True);ap.add_argument('--seed',required=True,type=int)
+    ap=argparse.ArgumentParser();ap.add_argument('--method',required=True,choices=['feddp','fedavg_lr','feddp_uniform_teacher']);ap.add_argument('--config-id',default='base',choices=list(CONFIGS));ap.add_argument('--attempt',default='attempt-01');ap.add_argument('--target',required=True);ap.add_argument('--seed',required=True,type=int)
     ap.add_argument('--rounds',type=int);ap.add_argument('--out',default='outputs/course');ap.add_argument('--stop-after',type=int)
     ap.add_argument('--purpose',choices=['comparison','tuning','smoke','alignment'],default='comparison')
     args=ap.parse_args(); torch.set_num_threads(1); torch.set_num_interop_threads(1)
@@ -57,9 +59,9 @@ def main():
     cfg,task,clients,target,public,audit=load_data(args.target); rounds=args.rounds or cfg['rounds']
     assert task['family']=='PROMISE' and args.seed in [0,1,2]
     cfg['course_method']=args.method;cfg['method']=args.method;cfg['config_id']=args.config_id
-    if args.config_id=='distill_epochs_5':
+    if args.config_id!='base':
         assert args.method=='feddp' and args.target=='ant-1.7'
-        cfg['distill_epochs']=5
+        cfg.update(CONFIGS[args.config_id])
     cfg['rounds']=rounds
     cfg['purpose']=args.purpose
     cfg['source_protocol_id']=cfg['protocol_id']

@@ -13,7 +13,7 @@
 
 方法：feddp 保留 LHA 与蒸馏；fedavg_lr 只保留本地优化和按过采样样本数聚合；feddp_uniform_teacher 按每条公开样本 1/K 加权 logits，然后执行原温度 KL 蒸馏。所有方法保留本地 AdamW、调度器与过采样口径。FedAvg 为保持 RNG 对齐仍抽取公开索引，但不执行教师推理、LHA 或蒸馏；输出公开索引为空、蒸馏损失和教师摘要为 null。
 
---config-id 支持 base 和 distill_epochs_5（仅 ant-1.7 完整 feddp）；后者只修改 distill_epochs=5。--out 相对仓库根目录，路径展开为 method/target/config_id/seed/attempt。--attempt 默认为 attempt-01；--stop-after 可用于轮次边界中断检查。
+--config-id 支持交接文档中的全部十组配置，定义在 configs.py；非 base 配置仅用于 ant-1.7 完整 feddp，每次只覆盖一个参数。--out 相对仓库根目录，路径展开为 method/target/config_id/seed/attempt。--attempt 默认为 attempt-01；--stop-after 可用于轮次边界中断检查。
 
 续跑身份包含课程代码指纹、冻结代码及数据指纹、完整配置、方法、目标、种子和轮数；不匹配拒绝续跑。检查点保存 torch、NumPy Generator 和 Python RNG 状态。本地优化器与服务器优化器按冻结实现每轮重建。
 
@@ -44,3 +44,5 @@ checks 对三种方法分别比较 2 轮连续运行和 1+1 轮中断续跑，�
 每个候选任务从最终模型重放验证与目标预测，校验固定行号、源验证阈值及客户端宏平均 MCC/Recall、测试指标、过采样聚合数量、公开采样和方法记录。额外指标 Precision 的零分母处理固定为 0，混淆矩阵保留 tn/fp/fn/tp。每次尝试保留 stdout/stderr、完整配置、来源及输入哈希、核验与交付清单。最终模型保存在本地并整理到个人结果目录；完整检查点保存在 outputs/course/member03。
 
 本工作流不宣称已完成组长的 33 条历史复用审计、公共合并和全组冻结，也不宣称替代组员五验收。结果执行完成与全组正式接受分别记录；后续若公共版本改变训练行为，应按团队统一决定补跑，并保留当前尝试。
+
+2026-11-29：冻结版对照 attempt-01 在检查点原子替换时出现 WinError 5，保留在 outputs/course/member03/alignment/frozen/ant-1.7/0/。课程版新增有界原子替换重试；不改动训练数值逻辑。修订后的检查与训练写入 outputs/course/member03-v2/，旧检查与尝试全部保留。

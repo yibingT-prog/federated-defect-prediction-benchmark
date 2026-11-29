@@ -17,16 +17,18 @@ import pandas as pd
 
 from artifacts import REPO, FROZEN, verify, manifest, code_state, sha256
 from common import read, save
+from storage import save
 
 PYTHON = sys.executable
 DELIVERY = REPO/'results/course/member03'
-OUTPUT = REPO/'outputs/course/member03'
+OUTPUT = REPO/'outputs/course/member03-v2'
 TRAIN = REPO/'experiments/course/train.py'
 ATOL, RTOL = 1e-6, 1e-5  # Fixed before replay; never loosened from observations.
 
 
 def command(command, folder, append=False):
     folder.mkdir(parents=True, exist_ok=True)
+    append = append or (folder/'train_stdout.txt').exists()
     with (folder/'train_stdout.txt').open('a' if append else 'w', encoding='utf-8') as out, (folder/'train_stderr.txt').open('a' if append else 'w', encoding='utf-8') as err:
         result = subprocess.run(command, cwd=REPO, stdout=out, stderr=err)
     if result.returncode:
@@ -105,7 +107,7 @@ def main():
             records.append(dict(method=method,resume_equivalence=comparison,identity_mismatch_rejected=True))
             deliver(full,DELIVERY/'smoke'/method/target/'0'/'attempt-02')
             print('Passed checks',method,flush=True)
-        save(DELIVERY/'mechanism_and_resume_checks.json',dict(ok=True,mechanism_tests=5,records=records))
+        save(DELIVERY/'mechanism_and_resume_checks.json',dict(ok=True,mechanism_tests=7,records=records))
     elif args.phase == 'alignment':
         assert (DELIVERY/'mechanism_and_resume_checks.json').exists()
         course=run(OUTPUT/'alignment/course','feddp','ant-1.7','base',0,50,'alignment')

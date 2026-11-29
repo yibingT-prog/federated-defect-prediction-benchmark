@@ -5,10 +5,22 @@ import numpy as np
 import torch
 from train import LR, cosine_weights, oversample, FROZEN
 from methods import fed_round, teacher_weights
+from configs import CONFIGS
+from storage import replace
 spec=importlib.util.spec_from_file_location('frozen_train',FROZEN/'train.py')
 frozen=importlib.util.module_from_spec(spec);spec.loader.exec_module(frozen)
 
 class Mechanisms(unittest.TestCase):
+    def test_configurations_change_one_parameter(self):
+        self.assertEqual(len(CONFIGS),10)
+        self.assertEqual(CONFIGS['base'],{})
+        for name, overrides in CONFIGS.items():
+            if name!='base': self.assertEqual(len(overrides),1)
+        self.assertEqual(CONFIGS['distill_epochs_5'],{'distill_epochs':5})
+    def test_transient_windows_replace_retry(self):
+        with patch('storage.os.replace',side_effect=[PermissionError('locked'),None]) as mocked, patch('storage.time.sleep'):
+            replace('source','destination')
+            self.assertEqual(mocked.call_count,2)
     def setUp(self):
         torch.set_num_threads(1);torch.manual_seed(0)
         rng=np.random.default_rng(0)
