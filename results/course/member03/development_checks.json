@@ -1,0 +1,41 @@
+{
+  "status": "development_checks_passed",
+  "formal_completed": 0,
+  "base_commit": "eb6e5e33cc947e14bd00da613b61eac1eb20c5c3",
+  "mechanism_tests": {
+    "command": ".venv-course312/Scripts/python.exe experiments/course/test_mechanisms.py",
+    "passed": 4
+  },
+  "smoke": [
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "lucene-2.4",
+      "seed": 0,
+      "rounds": 2,
+      "status": "completed",
+      "path": "results\\course\\member03\\smoke\\feddp_uniform_teacher\\lucene-2.4\\0\\attempt-01"
+    },
+    {
+      "method": "feddp",
+      "target": "ant-1.7",
+      "seed": 0,
+      "rounds": 2,
+      "status": "completed",
+      "path": "results\\course\\member03\\smoke\\feddp\\ant-1.7\\0\\attempt-01"
+    },
+    {
+      "method": "fedavg_lr",
+      "target": "lucene-2.4",
+      "seed": 0,
+      "rounds": 2,
+      "status": "completed",
+      "path": "results\\course\\member03\\smoke\\fedavg_lr\\lucene-2.4\\0\\attempt-01"
+    }
+  ],
+  "pending": [
+    "team public-code freeze",
+    "full ant-1.7 seed0 equivalence replay",
+    "course result verifier integration",
+    "15 formal 50-round runs"
+  ]
+}
