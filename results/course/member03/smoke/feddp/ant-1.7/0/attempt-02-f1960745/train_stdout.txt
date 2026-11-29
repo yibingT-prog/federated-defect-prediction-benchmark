@@ -1,0 +1,2 @@
+ant-1.7 seed=0 round=1/2 seconds=2.840
+ant-1.7 seed=0 round=2/2 seconds=0.875

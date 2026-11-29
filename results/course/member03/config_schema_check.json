@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "probability_atol": 1e-06,
+  "probability_rtol": 1e-05,
+  "files": {
+    "predictions.csv": {
+      "rows_equal": true,
+      "probabilities_close": true,
+      "maximum_absolute_difference": 0.0,
+      "prediction_differences_at_left_threshold": 0
+    },
+    "validation_predictions.csv": {
+      "rows_equal": true,
+      "probabilities_close": true,
+      "maximum_absolute_difference": 0.0,
+      "prediction_differences_at_left_threshold": 0
+    }
+  },
+  "threshold_equal": true,
+  "run_path": "outputs/course/member03-delivery-schema/fedavg_lr/lucene-2.4/base/0/attempt-01",
+  "code_commit": "e6941261d9b3fb6b8c09eb98eff34e4a11a11634"
+}

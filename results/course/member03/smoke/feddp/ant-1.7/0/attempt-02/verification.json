@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "verifier": "member03-artifacts-v1",
+  "verifier_sha256": "7001a7eb0a79f51ba7064cf7faf87b9a5a3c2981369e8b62c5522de46e2cd4d3",
+  "rounds": 2,
+  "source_rows": 819,
+  "test_rows": 745,
+  "metrics_max_abs_difference": 0.0,
+  "model_replay_atol": 1e-06,
+  "model_replay_rtol": 1e-05,
+  "training_code_committed": true,
+  "team_acceptance": "pending",
+  "checks": [
+    "row identities",
+    "labels",
+    "probabilities",
+    "source validation threshold",
+    "client macro metrics",
+    "test metrics",
+    "model replay",
+    "aggregation counts",
+    "method records",
+    "input hashes"
+  ]
+}

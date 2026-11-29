@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 3457,
+      "sha256": "2f2dfad0943124a938d5e78636b1d7118c4a9f2fcdc5669a52ca9e06cd1cbc33"
+    },
+    {
+      "path": "data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "final_model.pt",
+      "bytes": 1712,
+      "sha256": "173724872327ea6e96eb5b7b6bb9ad7ae06facb2b56ca435bf948259bcdeb72f"
+    },
+    {
+      "path": "history.json",
+      "bytes": 443210,
+      "sha256": "a13addc89321ecc4782f7d4623130feecd9073492050575760cd10156c671e4c"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 8169,
+      "sha256": "2b89add56a1e9228f06e57b4fd021665b15b2037821d5a2180ef92401c096c97"
+    },
+    {
+      "path": "predictions.csv",
+      "bytes": 7780,
+      "sha256": "69a238e5ad52c90330c8cfe3b1142c7a8228a08d970a4daa4d5106cc79a69c01"
+    },
+    {
+      "path": "progress.json",
+      "bytes": 6685,
+      "sha256": "ad9a36ecd9c5f15b2ba57e24f76d4f461c5eb02c2a25887ba58f4152b597da38"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 10000,
+      "sha256": "22bddfb301ae8c8545fdc235cafef8bf837ea04a0c837740717a3331af04e85f"
+    },
+    {
+      "path": "resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "3e2544d82f294e882320a246f86bae88945b3a5ee1862af285d7b94e98ccc04a"
+    },
+    {
+      "path": "validation_predictions.csv",
+      "bytes": 23602,
+      "sha256": "31246bddb204c396d2b18e27e447b1a53c5f103405e0bc3076aa8cc7fe95b952"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    }
+  ],
+  "model": {
+    "path": "final_model.pt",
+    "sha256": "173724872327ea6e96eb5b7b6bb9ad7ae06facb2b56ca435bf948259bcdeb72f"
+  }
+}

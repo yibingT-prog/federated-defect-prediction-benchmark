@@ -1,0 +1,73 @@
+{
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 3285,
+      "sha256": "de66834087a52a533fd36120fe5e35b8b4f59440a16f8a6b0f5bf918f6e908b7"
+    },
+    {
+      "path": "data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "final_model.pt",
+      "bytes": 1712,
+      "sha256": "d5fa95c535aa8372900784a1d01df54b27370f09fc79ef2665089ff9ab528816"
+    },
+    {
+      "path": "history.json",
+      "bytes": 984,
+      "sha256": "cc106b29cdf45048077ae97952b64500bba0b75e61315a07101ce5d1bce5311d"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 7999,
+      "sha256": "c10d1968a5f99d759cf4db3a4a9c565e4502d664f16db4fb6cb5de350fe4332e"
+    },
+    {
+      "path": "predictions.csv",
+      "bytes": 7742,
+      "sha256": "74d813641c72df7480dd9cee59cf6e0c54b946aed29a38315376ce4079fb5204"
+    },
+    {
+      "path": "progress.json",
+      "bytes": 6539,
+      "sha256": "9ffb87c5e3ef95e74c4d0231c9d35d81351b7772e069f1fab0c13477d9810c25"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 9842,
+      "sha256": "353f550cb21e84f79fa4622ee1dd04ffa929374506156d2e2ebf1041e5487eab"
+    },
+    {
+      "path": "train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "train_stdout.txt",
+      "bytes": 86,
+      "sha256": "f1e909d369b41c3fd0c3cbbeada0a39fe30af597667bb69922873c33a6b4dd83"
+    },
+    {
+      "path": "validation_predictions.csv",
+      "bytes": 23622,
+      "sha256": "72f3988e9523cc9eee2853fe719c4771d21c1468a1c4f8af7e1ab06c792ceb1f"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 635,
+      "sha256": "d2f552b553619331707e4a1f6953fb28852268220e56bfe864479b066ace1a77"
+    }
+  ],
+  "model": {
+    "path": "final_model.pt",
+    "sha256": "d5fa95c535aa8372900784a1d01df54b27370f09fc79ef2665089ff9ab528816"
+  }
+}

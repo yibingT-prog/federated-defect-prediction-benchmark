@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "code_state": {
+    "code_commit": "bb08b9727c1a727ea5573da5be94ed7357bc4695",
+    "training_code_dirty": false
+  },
+  "current_frozen_vs_course": {
+    "ok": true,
+    "probability_atol": 1e-06,
+    "probability_rtol": 1e-05,
+    "files": {
+      "predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 0.0,
+        "prediction_differences_at_left_threshold": 0
+      },
+      "validation_predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 0.0,
+        "prediction_differences_at_left_threshold": 0
+      }
+    },
+    "threshold_equal": true
+  },
+  "historical_vs_course": {
+    "ok": true,
+    "probability_atol": 1e-06,
+    "probability_rtol": 1e-05,
+    "files": {
+      "predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 1.4000000003733248e-07,
+        "prediction_differences_at_left_threshold": 0
+      },
+      "validation_predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 1.6999999996603066e-07,
+        "prediction_differences_at_left_threshold": 0
+      }
+    },
+    "threshold_equal": true
+  },
+  "scope": "ant-1.7 seed0 only; does not certify all 33 historical runs",
+  "group_acceptance": "pending"
+}

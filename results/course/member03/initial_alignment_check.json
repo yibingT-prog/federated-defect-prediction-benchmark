@@ -1,0 +1,44 @@
+{
+  "code_commit": "f1960745",
+  "frozen_vs_course": {
+    "ok": true,
+    "probability_atol": 1e-06,
+    "probability_rtol": 1e-05,
+    "files": {
+      "predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 0.0,
+        "prediction_differences_at_left_threshold": 0
+      },
+      "validation_predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 0.0,
+        "prediction_differences_at_left_threshold": 0
+      }
+    },
+    "threshold_equal": true
+  },
+  "historical_vs_course": {
+    "ok": true,
+    "probability_atol": 1e-06,
+    "probability_rtol": 1e-05,
+    "files": {
+      "predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 1.4000000003733248e-07,
+        "prediction_differences_at_left_threshold": 0
+      },
+      "validation_predictions.csv": {
+        "rows_equal": true,
+        "probabilities_close": true,
+        "maximum_absolute_difference": 1.6999999996603066e-07,
+        "prediction_differences_at_left_threshold": 0
+      }
+    },
+    "threshold_equal": true
+  },
+  "frozen_file_lock_failure_recovered_by_resume": true
+}

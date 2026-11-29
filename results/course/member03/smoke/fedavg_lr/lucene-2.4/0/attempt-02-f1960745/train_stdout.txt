@@ -1,0 +1,2 @@
+lucene-2.4 seed=0 round=1/2 seconds=2.963
+lucene-2.4 seed=0 round=2/2 seconds=0.936

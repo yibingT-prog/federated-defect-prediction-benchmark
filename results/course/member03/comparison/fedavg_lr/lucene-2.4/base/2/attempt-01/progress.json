@@ -1,0 +1,140 @@
+{
+  "round": 50,
+  "total": 50,
+  "status": "completed",
+  "identity": {
+    "fingerprint": "7016471b6e268d97214f2bf87295ae951de4da4b08b02b6d83eef2137b872b84",
+    "target": "lucene-2.4",
+    "seed": 2,
+    "rounds": 50,
+    "config": {
+      "method": "fedavg_lr",
+      "protocol_id": "course-member03-candidate-v1",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rounds": 50,
+      "split_seed": 20261110,
+      "expected_runs": 230,
+      "threshold": "source-validation client-macro MCC; tie Recall then lower threshold",
+      "native_threshold": 0.5,
+      "model_selection": "final prescribed round only",
+      "source_splits": "unchanged frozen v3 per-client train/validation; no global cross-client grouping",
+      "features": "all numeric metrics including LOC; common ordered schema within each family",
+      "data_families": {
+        "AEEEM": [
+          "EQ",
+          "JDT",
+          "LC",
+          "ML",
+          "PDE"
+        ],
+        "NASA": [
+          "CM1",
+          "MW1",
+          "PC1",
+          "PC3",
+          "PC4"
+        ],
+        "PROMISE": [
+          "ant-1.7",
+          "camel-1.6",
+          "ivy-2.0",
+          "jedit-4.0",
+          "log4j-1.0",
+          "lucene-2.4",
+          "poi-3.0",
+          "synapse-1.2",
+          "tomcat",
+          "velocity-1.6",
+          "xalan-2.4",
+          "xerces-1.3"
+        ],
+        "Relink": [
+          "Apache",
+          "Safe",
+          "Zxing"
+        ],
+        "SOFTLAB": [
+          "ar1",
+          "ar3",
+          "ar4",
+          "ar5",
+          "ar6"
+        ]
+      },
+      "public_projects": {
+        "PROMISE": "camel-1.6",
+        "SOFTLAB": "ar1",
+        "AEEEM": "ML",
+        "NASA": "PC4",
+        "Relink": "Zxing"
+      },
+      "target_labels": "evaluation only",
+      "target_unlabeled_access": "target-local MinMax scaling",
+      "strict_author_reproduction": false,
+      "local_epochs": 10,
+      "batch_size": 64,
+      "local_lr": 0.001,
+      "distill_lr": 0.0001,
+      "distill_epochs": 10,
+      "temperature": 5,
+      "public_sample_limit": 700,
+      "participation": 1.0,
+      "optimizer": "AdamW, weight_decay=0.01",
+      "source_scaling": "Per-project MinMax; fit source train, public features, target unlabeled features separately; declared study preprocessing",
+      "public_selection": "camel and ar1 follow paper; largest project by sample count in new families, no outcome-based selection",
+      "public_sampling": "without replacement; min(700, available records), matching author code",
+      "local_resampling": "fixed random oversampling of source training only to equal class counts",
+      "aggregation": "oversampled private training row count weighted FedAvg; no distillation",
+      "scheduler_fixes": "local ReduceLROnPlateau(mode=max,patience=3,factor=.2) receives training accuracy; KD mode=min,patience=1 receives mean KL loss",
+      "implementation": "Author-code-guided portable reimplementation with explicit bug fixes; NOT an untouched author run",
+      "source_paper": "08_Better_Knowledge_Enhancement_for_Privacy-Preserving_CPDP_SEP_2025.pdf",
+      "author_fixes": [
+        "CPU device handling",
+        "replace placeholder paths",
+        "keep density as tensor",
+        "pass scalar to plateau schedulers",
+        "resolve placeholder loader; preserve Client.train oversampled row counts for aggregation"
+      ],
+      "course_method": "fedavg_lr",
+      "config_id": "base",
+      "purpose": "comparison",
+      "source_protocol_id": "rq1-project-lopo-local-groups-v3-feddp-resources-v1",
+      "weight_decay": 0.01,
+      "model_aggregation": "oversampled private training sample counts",
+      "teacher_combination": null,
+      "distillation_enabled": false
+    },
+    "method": "fedavg_lr",
+    "inputs": {
+      "experiments/homogeneous/feddp-resource-20261116/protocol.json": "fe348ea8ef5c56732aa4582f2990235e6e36843c4456d16012a437d3fa0ba3d0",
+      "experiments/homogeneous/feddp-resource-20261116/tasks.json": "11eb114da4f5734b275e0f44127d8b07061f629422a51088abf5a95ff0aa556d",
+      "experiments/homogeneous/feddp-resource-20261116/data_manifest.json": "078f461cceaaa0ced8667b9500c8595d78f499f167ce75972dbef41b1ab8fc5b",
+      "experiments/homogeneous/feddp-resource-20261116/target_splits.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "experiments/homogeneous/feddp-resource-20261116/splits/lucene-2.4_splits.json": "71eaabd8f915404aa3e9c7a57aa7b767ff398202891d1b38669daa0fac8378bb",
+      "experiments/homogeneous/feddp-resource-20261116/data/lucene-2.4.csv": "9b3b3650255631f08cedcb0de8de81305d677c2f2926448c7fcde970b37bdf80",
+      "experiments/homogeneous/feddp-resource-20261116/data/ant-1.7.csv": "2caef9887cbefef404057a13aff6ef86ff3a45c9dc5feddd13b0a0f58f4eb262",
+      "experiments/homogeneous/feddp-resource-20261116/data/ivy-2.0.csv": "27a768f588398e6422b660fb266606ac45346247913b6ef96cb335d57ec04733",
+      "experiments/homogeneous/feddp-resource-20261116/data/jedit-4.0.csv": "d697fcfdcc1a2b7645b7b4202367fa354f416cc566d87a9588efc7a9c39be357",
+      "experiments/homogeneous/feddp-resource-20261116/data/log4j-1.0.csv": "c71ed16904888cf50d5a175abe0935a63df12987f4f2eb740a07cac176e194b4",
+      "experiments/homogeneous/feddp-resource-20261116/data/poi-3.0.csv": "b8f791c65a63c0efc9012c429e353c88048056f3a5fb761e789e9c70a80900c9",
+      "experiments/homogeneous/feddp-resource-20261116/data/synapse-1.2.csv": "51b694e4f0f45a47322819eaeceddf07e34ba5210776416094488b4873c15c3d",
+      "experiments/homogeneous/feddp-resource-20261116/data/tomcat.csv": "5d37d48add9110b94ae4434aacae227529af19665c57e27545b7ee927bb2d72b",
+      "experiments/homogeneous/feddp-resource-20261116/data/velocity-1.6.csv": "17293ac2589fa0dd51a43b88aa443cefde77c5447f4f3abf0f9f43912728e6c7",
+      "experiments/homogeneous/feddp-resource-20261116/data/xalan-2.4.csv": "e6e7409a761932694e7aff66f38dc1bee8e4edee838b5476cc8168b68a965d5f",
+      "experiments/homogeneous/feddp-resource-20261116/data/xerces-1.3.csv": "574a30a4fa0b15aa2aed06a5a1530b8d535ec7439f737cba0008d8f912af1a28",
+      "experiments/homogeneous/feddp-resource-20261116/data/camel-1.6.csv": "18c5f0ab13f177e7a5b6debb6ff37ecd6dcdf27e89bf96a711afd50c7e2b6e22"
+    },
+    "code_commit": "bb08b9727c1a727ea5573da5be94ed7357bc4695"
+  }
+}

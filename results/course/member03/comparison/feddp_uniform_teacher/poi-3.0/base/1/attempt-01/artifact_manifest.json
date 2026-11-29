@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 3454,
+      "sha256": "7095b0de88446da196642dcedc3b9e65129ff62233433177d77dc82a69a749d8"
+    },
+    {
+      "path": "data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "final_model.pt",
+      "bytes": 1712,
+      "sha256": "1c69e06e5b59103fcea3686e8defbc68a3768ee6711275e928a91f7ab17bfd65"
+    },
+    {
+      "path": "history.json",
+      "bytes": 443312,
+      "sha256": "45c5b8ae8553e1cb0182cd4bcf1744638a0016e5714741dc7a6a43a0df700238"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 8024,
+      "sha256": "87d60846ad59cad8ee306543686c5bfdbc6c5ae019d23244c6459b9d24b67ab6"
+    },
+    {
+      "path": "predictions.csv",
+      "bytes": 10176,
+      "sha256": "6ec6b76773cbc665d32537ee71ebfe242f81b0bb9f3358414a9b8bce3ed63df0"
+    },
+    {
+      "path": "progress.json",
+      "bytes": 6679,
+      "sha256": "79ac03882b622ba6a3ed1726ad73b1cfce5b1d4eb9f37dd068fe51b072e30784"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 9988,
+      "sha256": "bd66372796ac181c0e8eac6f95c963bd1096d48e5bc0b65f2e7e898f93eed566"
+    },
+    {
+      "path": "resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "bfbffcb1941af6d10f34fb75c0bfa0b35dbc0f5e8bd5d0b2b6457496f018f4e2"
+    },
+    {
+      "path": "validation_predictions.csv",
+      "bytes": 23527,
+      "sha256": "a1b9e69e6ae7f86a365bcc8fd3b3e362a2a99ac22bf5b4149db6f944bce76bf1"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    }
+  ],
+  "model": {
+    "path": "final_model.pt",
+    "sha256": "1c69e06e5b59103fcea3686e8defbc68a3768ee6711275e928a91f7ab17bfd65"
+  }
+}

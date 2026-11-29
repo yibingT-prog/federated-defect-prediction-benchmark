@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "failure.json",
+      "bytes": 646,
+      "sha256": "bc2314d978f6b241e48bffaf4ca8719c1e3f61f739435915551ae61ee52dbc85"
+    },
+    {
+      "path": "original_failure.json",
+      "bytes": 610,
+      "sha256": "5a7a0427aa983a2dea5a8e4707fbf5db2c4c81203d1d92d87cf92b4071af34a6"
+    },
+    {
+      "path": "train_stderr.txt",
+      "bytes": 986,
+      "sha256": "2c1ca3d2ba02e05c30f232de94c22ef4526abcd5e4e92e21b5d99792d2aaa8bf"
+    },
+    {
+      "path": "train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "6b82b275796b5bcfb3d155752c6d1f555dcb483e0df6ef98dc4da26b41915984"
+    }
+  ],
+  "model": null
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\code\\ai_lab\\federated-defect-prediction-benchmark\\.venv-course312\\Scripts\\python.exe",
+    "C:\\code\\ai_lab\\federated-defect-prediction-benchmark\\experiments\\homogeneous\\feddp-resource-20261116\\train.py",
+    "--target",
+    "ant-1.7",
+    "--seed",
+    "0",
+    "--rounds",
+    "50",
+    "--out",
+    "C:\\code\\ai_lab\\federated-defect-prediction-benchmark\\outputs\\course\\member03\\alignment\\frozen"
+  ],
+  "returncode": 1,
+  "reason": "See train_stderr.txt",
+  "timestamp_unix": 1795957442.6543381,
+  "status": "failed",
+  "retry_directory": null
+}

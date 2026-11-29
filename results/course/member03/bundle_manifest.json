@@ -1,0 +1,2481 @@
+{
+  "files": [
+    {
+      "path": "alignment/course/ant-1.7/0/artifact_manifest.json",
+      "bytes": 5498,
+      "sha256": "3d0d3d25a9b529a421a0be1da8cd975763cc256b0cdf7d2b56d152f323d60918"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/config.json",
+      "bytes": 3375,
+      "sha256": "a1c18d270fae9099df35b2d675ec4673800a38a4d34a139e3090e50910b94104"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/final_model.pt",
+      "bytes": 1712,
+      "sha256": "f832577403b974fe1de51f6ec2751421604362d826670948031055c18a9fbd17"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/history.json",
+      "bytes": 443356,
+      "sha256": "d029362992e2dd563a5ef280c530663b7af76dee3b07b5706a82c54f76732b29"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/last10_native_metrics.json",
+      "bytes": 1976,
+      "sha256": "b4d92aea38c556a3e5305ee408314139dc86723c9cc06462bd82ab5b42735e8e"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/metrics.json",
+      "bytes": 8165,
+      "sha256": "a28987c58d6915e308480dc3823282e7db1a2e26a26446ca0bfcbb6cf5775697"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions.csv",
+      "bytes": 17164,
+      "sha256": "cf31083873a0985b1b3ff025087093eee78f31bae5bd532ede6e3e63b1d509c4"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_41.csv",
+      "bytes": 12998,
+      "sha256": "05c2223d6823957091b7fa5c563ec72c5177a92bc19e32dcb9352473908ddaf0"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_42.csv",
+      "bytes": 12983,
+      "sha256": "f7785e721c1173ea84fdc27dd217d850b439e913effb8b0cd1bf8515ad423ae2"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_43.csv",
+      "bytes": 13024,
+      "sha256": "d85caa3089824c241dd0f4a286ee39de7149956bfa58d8f17499482d391d5ea5"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_44.csv",
+      "bytes": 13010,
+      "sha256": "9aab10a8c6717fda48dcb5cb65e84c171e96e80dd38f718267f4a8bd65ca88d6"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_45.csv",
+      "bytes": 13007,
+      "sha256": "5446c3c45ff98fda9b7231db9c7f5d2db245724d2b3ca7a77d83b4dd65ae3e46"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_46.csv",
+      "bytes": 13009,
+      "sha256": "ffb9150193408328fe29db1f5ebff5b5ad0b61b57c6f6d47580e40724a187367"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_47.csv",
+      "bytes": 13005,
+      "sha256": "d11d016d0de9437936e7ad3222d1bc3c7a2d573e3c76dd8f7e1eda0b4a25ea6c"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_48.csv",
+      "bytes": 13005,
+      "sha256": "9f89fbf16a59f89cb819f70ea7586bcad8c678efa82b9ec19ef2192b9fef60ce"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_49.csv",
+      "bytes": 13013,
+      "sha256": "22ac2d4c4b4a723b2c2172f09a22da4d1e8b00b63dd15df58d5a991ab4ce9113"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/predictions_round_50.csv",
+      "bytes": 12998,
+      "sha256": "9a024dd1c075d943165ac4731071526b405404880950978e258858e1e1cee726"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/progress.json",
+      "bytes": 6622,
+      "sha256": "62c80c2f15853129ce75c4cc4684b36f0985002ad27875b2168ba1167ea2ca6e"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/provenance.json",
+      "bytes": 9923,
+      "sha256": "d2ff8ea8853682e8c62d8236ea5714ebebca9c65bfd1c911dd16f5df9fa0307d"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_41.pt",
+      "bytes": 1694,
+      "sha256": "a14fc979c6dd1c01b3b62bb9695bf54f0b8a3ee3d23b80f3aae6c9cf1a63b72b"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_42.pt",
+      "bytes": 1694,
+      "sha256": "e4489bccaa2db24dfe265ee65ececc3cd7f5825b2063df5b6ba71e6bf239c2cc"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_43.pt",
+      "bytes": 1694,
+      "sha256": "647470989add574dda48d83675971212587cc54e6e817ee3846178bfa0e8d472"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_44.pt",
+      "bytes": 1694,
+      "sha256": "c9602f508c2880ca28093135c208ac4ec1591010ab7b4cef39a071a672653bfa"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_45.pt",
+      "bytes": 1694,
+      "sha256": "24ea9c046b1d545cc51f764ecff2885f84dd7bbf62a2695cd07d6012245e5a2f"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_46.pt",
+      "bytes": 1694,
+      "sha256": "4f0bc2777266bc0c8ba74d32131c5b753d4f245e84c4c73f384986aa3d8b7b7c"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_47.pt",
+      "bytes": 1694,
+      "sha256": "7c3eeb9ad2cf57d77cc94b10386678a1905ba70718c2eae162c93e7a5b6deca7"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_48.pt",
+      "bytes": 1694,
+      "sha256": "443b96ecec168e78239e4babe1c8dc43a86eaae17232e348682333062627a658"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_49.pt",
+      "bytes": 1694,
+      "sha256": "5240ddb11f099f0b6b1c23ab3c572a83f733ae0abbabd7b87966c728561a7f1e"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/round_50.pt",
+      "bytes": 1694,
+      "sha256": "7d09387b71618c0d10d1faf9c06738770f3ea8a16947524b86aff23a35b41cd7"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "7c80e21bf9f047101a0387bae10d02eb975ae101aa3a2587cdb9a0474c13b0bc"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/validation_predictions.csv",
+      "bytes": 21927,
+      "sha256": "ccb6e1e26a70f98793b66162c6f772ddb8d19b86a27048944e6a1c21aefd9330"
+    },
+    {
+      "path": "alignment/course/ant-1.7/0/verification.json",
+      "bytes": 636,
+      "sha256": "dbdd885b78b0e77cbc3bb05dbd90849b7320b0b70e9f05839033067e71e01ec9"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/artifact_manifest.json",
+      "bytes": 4881,
+      "sha256": "ffb276b7c20786839b6edc3dd915951a217559496525358868ad4536d3569cef"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/final_model.pt",
+      "bytes": 1712,
+      "sha256": "f832577403b974fe1de51f6ec2751421604362d826670948031055c18a9fbd17"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/history.json",
+      "bytes": 443355,
+      "sha256": "ac1f9563663727443b8d9ae3de3ea52a33599c2b3053e598c578160a2e3b24e4"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/last10_native_metrics.json",
+      "bytes": 1976,
+      "sha256": "b4d92aea38c556a3e5305ee408314139dc86723c9cc06462bd82ab5b42735e8e"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/metrics.json",
+      "bytes": 1286,
+      "sha256": "786f0a3c8d83e471d7a625551bb0f805c435c2751b65ea93eb176aa504f5b9f2"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions.csv",
+      "bytes": 17164,
+      "sha256": "cf31083873a0985b1b3ff025087093eee78f31bae5bd532ede6e3e63b1d509c4"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_41.csv",
+      "bytes": 12998,
+      "sha256": "05c2223d6823957091b7fa5c563ec72c5177a92bc19e32dcb9352473908ddaf0"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_42.csv",
+      "bytes": 12983,
+      "sha256": "f7785e721c1173ea84fdc27dd217d850b439e913effb8b0cd1bf8515ad423ae2"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_43.csv",
+      "bytes": 13024,
+      "sha256": "d85caa3089824c241dd0f4a286ee39de7149956bfa58d8f17499482d391d5ea5"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_44.csv",
+      "bytes": 13010,
+      "sha256": "9aab10a8c6717fda48dcb5cb65e84c171e96e80dd38f718267f4a8bd65ca88d6"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_45.csv",
+      "bytes": 13007,
+      "sha256": "5446c3c45ff98fda9b7231db9c7f5d2db245724d2b3ca7a77d83b4dd65ae3e46"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_46.csv",
+      "bytes": 13009,
+      "sha256": "ffb9150193408328fe29db1f5ebff5b5ad0b61b57c6f6d47580e40724a187367"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_47.csv",
+      "bytes": 13005,
+      "sha256": "d11d016d0de9437936e7ad3222d1bc3c7a2d573e3c76dd8f7e1eda0b4a25ea6c"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_48.csv",
+      "bytes": 13005,
+      "sha256": "9f89fbf16a59f89cb819f70ea7586bcad8c678efa82b9ec19ef2192b9fef60ce"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_49.csv",
+      "bytes": 13013,
+      "sha256": "22ac2d4c4b4a723b2c2172f09a22da4d1e8b00b63dd15df58d5a991ab4ce9113"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/predictions_round_50.csv",
+      "bytes": 12998,
+      "sha256": "9a024dd1c075d943165ac4731071526b405404880950978e258858e1e1cee726"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/progress.json",
+      "bytes": 244,
+      "sha256": "6a8df907cdde2dcec3783c1f7b0b11b26f48d1772c2dbebdaf0dbcc1c9ed0201"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_41.pt",
+      "bytes": 1694,
+      "sha256": "a14fc979c6dd1c01b3b62bb9695bf54f0b8a3ee3d23b80f3aae6c9cf1a63b72b"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_42.pt",
+      "bytes": 1694,
+      "sha256": "e4489bccaa2db24dfe265ee65ececc3cd7f5825b2063df5b6ba71e6bf239c2cc"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_43.pt",
+      "bytes": 1694,
+      "sha256": "647470989add574dda48d83675971212587cc54e6e817ee3846178bfa0e8d472"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_44.pt",
+      "bytes": 1694,
+      "sha256": "c9602f508c2880ca28093135c208ac4ec1591010ab7b4cef39a071a672653bfa"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_45.pt",
+      "bytes": 1694,
+      "sha256": "24ea9c046b1d545cc51f764ecff2885f84dd7bbf62a2695cd07d6012245e5a2f"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_46.pt",
+      "bytes": 1694,
+      "sha256": "4f0bc2777266bc0c8ba74d32131c5b753d4f245e84c4c73f384986aa3d8b7b7c"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_47.pt",
+      "bytes": 1694,
+      "sha256": "7c3eeb9ad2cf57d77cc94b10386678a1905ba70718c2eae162c93e7a5b6deca7"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_48.pt",
+      "bytes": 1694,
+      "sha256": "443b96ecec168e78239e4babe1c8dc43a86eaae17232e348682333062627a658"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_49.pt",
+      "bytes": 1694,
+      "sha256": "5240ddb11f099f0b6b1c23ab3c572a83f733ae0abbabd7b87966c728561a7f1e"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/round_50.pt",
+      "bytes": 1694,
+      "sha256": "7d09387b71618c0d10d1faf9c06738770f3ea8a16947524b86aff23a35b41cd7"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "a92e6926ef5e27f162cabd290bc466446d39c1c2a3383a6d48d19c6dad6af71e"
+    },
+    {
+      "path": "alignment/frozen/ant-1.7/0/validation_predictions.csv",
+      "bytes": 21927,
+      "sha256": "ccb6e1e26a70f98793b66162c6f772ddb8d19b86a27048944e6a1c21aefd9330"
+    },
+    {
+      "path": "alignment_check.json",
+      "bytes": 1470,
+      "sha256": "46154c7fe6f97e26b45d6ce4f3fe2e9950c81423babb70de22e26295c18eb9a7"
+    },
+    {
+      "path": "assigned_tasks.json",
+      "bytes": 2645,
+      "sha256": "4fd09b08ee5dbd77cbf1d24c69855e362b66c6691189f8d0e9b397fb3e7f58f9"
+    },
+    {
+      "path": "check_run_index.csv",
+      "bytes": 2264,
+      "sha256": "8f3002aa8addb2bc693d694ef7e3bf5a169f8ba2cd02f9f2842997315d3373ce"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/artifact_manifest.json",
+      "bytes": 2339,
+      "sha256": "bb491ea77e9f1df4e99c85812b140c2859296f171ec6f116e2fdc862a589e6f9"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/config.json",
+      "bytes": 3332,
+      "sha256": "06fa10e05e56284f4d05845e57f2930fa4e079557b9ca4fe2d00e6ff1b1d67c7"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "40dbf996a4fcabd5ced115f558bd7a38da41c1fe92d4a908e3ef20d35e38fe14"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/history.json",
+      "bytes": 24579,
+      "sha256": "a1f99f41412936b96b5c1ca5d5186bb5d2b463ef95b3b0944651e329017d8699"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/metrics.json",
+      "bytes": 8017,
+      "sha256": "64634f474dd8a8df615adfc56ee3af3b99cfb0a2ce7a0ad019edd2751504fa9a"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/predictions.csv",
+      "bytes": 7781,
+      "sha256": "22416d24cecc27d53c0c08fcfa077108e347972e2ec7b5d86523491c8613807d"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/progress.json",
+      "bytes": 6548,
+      "sha256": "e524ef264bc3a309ea376f8d81460fa7b752b835b53afd3139b2b39e00612be7"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/provenance.json",
+      "bytes": 9850,
+      "sha256": "c52c3ea1a2d4fe5d24c042beb9dedc630d431303146bc0539515ab7beb4fd738"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/resolved_training_config.json",
+      "bytes": 3291,
+      "sha256": "be3af164866ae392045e3fa5fb62ff587aea4a230e3559f13cf285835e1f2c06"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "75e3c3068f3f68a0c49fb9d13cf54a5a092902bdca684adc58e6434aa9695c3d"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/validation_predictions.csv",
+      "bytes": 23642,
+      "sha256": "f50621e1ac322b13867df7168d0b9d7b6e24b30571eeeece3e31dad528a4aaac"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/0/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/artifact_manifest.json",
+      "bytes": 2339,
+      "sha256": "5095772a993fdc6f7bb9b6804c08d5674befda07ad87702bc8c3237c74822146"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/config.json",
+      "bytes": 3332,
+      "sha256": "5a0a449e2118340803585aab6103133f041024460ad2e09feec4254f043a83e5"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "644f7bb6beee90eaa31234f5f4c37f57c8f8aa55eeb36b0de38a1762a30c1a43"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/history.json",
+      "bytes": 24577,
+      "sha256": "a9d020fca4c38ba883c105b7962b9aacfa303d9d4eb7ae23eb244ba262a14adf"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/metrics.json",
+      "bytes": 8008,
+      "sha256": "d454f18941903506404534a02b5f0d53b8a8b0feaef4f1af9baf2189a70f13b8"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/predictions.csv",
+      "bytes": 7778,
+      "sha256": "d572909d98b3e711b9cb0c4f0fa1e821afdbb66becff18d87369b8e310de7c10"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/progress.json",
+      "bytes": 6548,
+      "sha256": "4381306d8e76b80b08b2e19ea1c132e78f7122d113bcd695952f726aee06408b"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/provenance.json",
+      "bytes": 9850,
+      "sha256": "d5375cfdc4fcdaaf5f6a5b326afdcdbd60df0b0846e097931f5602cdca9ec3af"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/resolved_training_config.json",
+      "bytes": 3291,
+      "sha256": "be3af164866ae392045e3fa5fb62ff587aea4a230e3559f13cf285835e1f2c06"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "3f764105aff54e63c68f4a23b68001d530f6d342169708674292bc595a36dff2"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/validation_predictions.csv",
+      "bytes": 23667,
+      "sha256": "18d30d3b767282760be0f632f9746604cfe8aac879287f1c9f44c504abcda40c"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/1/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/artifact_manifest.json",
+      "bytes": 2339,
+      "sha256": "61cf3cd1c17ced5d1440ecccfcf7ebc079a3b83b2b59548b2b4e0272ce703a35"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/config.json",
+      "bytes": 3332,
+      "sha256": "db76a44acf81dc3982bc940ae683c39a5de0dc07d0372dd402feac1558ed5b20"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "6c7bc4ee94762bc5eda8df6ab16aa71aca6584aa0a1ad0c5031dc0be44511f0c"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/history.json",
+      "bytes": 24578,
+      "sha256": "25045f70bd9862fed41fad7b668ff1a881187917bae65562085d39e1585c4444"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/metrics.json",
+      "bytes": 8021,
+      "sha256": "82b86a937a6670cf886dbd01a422e171c13cd69574cef5370492ccf59fb5edc4"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/predictions.csv",
+      "bytes": 7786,
+      "sha256": "00d0995812ca05cd0ba20250610996f03db540e880990ac7e29ab702f63f5d7f"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/progress.json",
+      "bytes": 6548,
+      "sha256": "684aea2cbd1d6cdb708fcf3f683c581063f46e5803de33fc2b824b9f2f50e7b1"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/provenance.json",
+      "bytes": 9850,
+      "sha256": "2a475d170d5755b498c205b0118f9ed5ef67b8841eb8936d4a676e51038446c6"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/resolved_training_config.json",
+      "bytes": 3291,
+      "sha256": "be3af164866ae392045e3fa5fb62ff587aea4a230e3559f13cf285835e1f2c06"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "eab114124309c66ace026097cea86652da341038bcf61f54b7ad0a29c16b7507"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/validation_predictions.csv",
+      "bytes": 23640,
+      "sha256": "a4f7684a80775cb4f9cd3031aa14525aa1cea62e50899a54fcdc0dd518bd6118"
+    },
+    {
+      "path": "comparison/fedavg_lr/lucene-2.4/base/2/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/artifact_manifest.json",
+      "bytes": 2340,
+      "sha256": "eb3342b2b081290cbe1be82cf7e0709974c2fc10987f0450d8b35bbe7d1373f6"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/config.json",
+      "bytes": 3329,
+      "sha256": "d646978082f2ffdbf1e226ff673fb96573b4e7d637e34334691b176c46943f9c"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "b435f591c90abcdd10811ecd7142827ab78f0eeb3ea23543c47ecce070d18151"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/history.json",
+      "bytes": 24679,
+      "sha256": "5d171da342f503e1f88277d5df4a5dfa3ac2e11bba5c31fa5017a54e8737e728"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/metrics.json",
+      "bytes": 7888,
+      "sha256": "9620e5c8d0303b41aaac2a968e407abe541034b50e1f117fc7cdc2328edccbc6"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/predictions.csv",
+      "bytes": 10183,
+      "sha256": "9a2fc694317b503a7bd9e8aed95f3a3f0e50b1be2c7d3c985ab105b68ac83812"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/progress.json",
+      "bytes": 6542,
+      "sha256": "714c906a9ac4e7dda0b48869002b8529364f746761908cc178ceab43293a5270"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/provenance.json",
+      "bytes": 9839,
+      "sha256": "523456c797ef951075b3d0fb19d0e05091c9b3d38a944ebea3c1850e1254a82d"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/resolved_training_config.json",
+      "bytes": 3291,
+      "sha256": "be3af164866ae392045e3fa5fb62ff587aea4a230e3559f13cf285835e1f2c06"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "116b5874b6050ac9b7ab22990223243e435f65d0b367933ded5c3a881fb8d6e2"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/validation_predictions.csv",
+      "bytes": 23544,
+      "sha256": "173f0dd2a29962d545e80357d7472a6ec7a05dc6a2846b1a8ff68c5052be14dc"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/0/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/artifact_manifest.json",
+      "bytes": 2340,
+      "sha256": "b563639e445b5f31448962be35f534796d77d981d78b19431e6030bdb220c416"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/config.json",
+      "bytes": 3329,
+      "sha256": "9f8f66d420d5b9cd5366e5e9ad1fbdcd29a4585ecf352003258d2fa73cbbc802"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "c3e65ec94f4b90c4cc8e74a2fede1f974eecb1a8acb47b6f58ed92c8d5bbdd96"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/history.json",
+      "bytes": 24683,
+      "sha256": "98b1868b8a94d1ff8b82690d4bf9e9eb2f4a7d1c3ea0a6b3c1f61f967ecc7f65"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/metrics.json",
+      "bytes": 7878,
+      "sha256": "98ab505c7439912ac499cf7ca4d6d726d77835f6724a42d6fae9e33ace857ff3"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/predictions.csv",
+      "bytes": 10175,
+      "sha256": "956bb7c87cc359a7ecbaa9232c9036e8a21f406556defcec31a63c2b4e0d4ce2"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/progress.json",
+      "bytes": 6542,
+      "sha256": "260e2b13978edf5eab019211d090b2cb3d3e212747dcc8c432b5ce006be75642"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/provenance.json",
+      "bytes": 9838,
+      "sha256": "f4af8aaa01a528ee2e3b64e71eb6884054b482f1eac58e0ea2ec318db664e7f6"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/resolved_training_config.json",
+      "bytes": 3291,
+      "sha256": "be3af164866ae392045e3fa5fb62ff587aea4a230e3559f13cf285835e1f2c06"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "0ef5adddcae80addd9569e33424e9888c6f8783f1a72df066cdee185be8ed480"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/validation_predictions.csv",
+      "bytes": 23520,
+      "sha256": "aacd385cd27454579aac673417432119a228d13eb0d0f970eb68f00b2c51e059"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/1/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/artifact_manifest.json",
+      "bytes": 2340,
+      "sha256": "42d3b4fb26d9164dbe2321581d9023bcf42d88ee8a3018a38283c185e2eaf3fb"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/config.json",
+      "bytes": 3329,
+      "sha256": "d1e0f8977cf6e0f47c15eb0fe4cf600b94f9d8c0703122c642729a9753fe2451"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "005b664648af46575851721b431c7d3a4d06597aac61b58e60438f673966d76a"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/history.json",
+      "bytes": 24676,
+      "sha256": "5f67d00e96c03c17471b6114ca5fcddeaf2152c37a18329418ced300e23a2ad7"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/metrics.json",
+      "bytes": 7890,
+      "sha256": "d31e1de9b171a380ff71fdd6a30188e38ab418f908e63db77aa7b406e6612ef9"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/predictions.csv",
+      "bytes": 10151,
+      "sha256": "e0a8003af6ea365c83a2e59f82908ca4441e64490b1873c2426c823fa0b2489b"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/progress.json",
+      "bytes": 6542,
+      "sha256": "c0e69ec1afed3ec30d59815e8fc201ddac523d54c730a64117fbcc4f7f6db971"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/provenance.json",
+      "bytes": 9838,
+      "sha256": "f76e6dda6c7b7bf351f3fb71b0877e75dbd6743e4082e60adb44049d2e553b4b"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/resolved_training_config.json",
+      "bytes": 3291,
+      "sha256": "be3af164866ae392045e3fa5fb62ff587aea4a230e3559f13cf285835e1f2c06"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "cc6ce071d07e41ea439108d6ec13bb5f6089330cdae3fcfe59097b10c0894e3c"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/validation_predictions.csv",
+      "bytes": 23523,
+      "sha256": "88763f1fd05abc6786dce8689b51e550f55bcd952eb6d70b6df0c4c64acf4752"
+    },
+    {
+      "path": "comparison/fedavg_lr/poi-3.0/base/2/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/artifact_manifest.json",
+      "bytes": 2341,
+      "sha256": "916cf6c1a0122fb74457bd756154e5393e9cbf807fc3125c68a2f5c3beac3c66"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/config.json",
+      "bytes": 3457,
+      "sha256": "402ffa7f69799967569ffda08060f6d58909106a8ec98fd750a532308514b920"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "088b861b670bd956e8838a53953d6a0c49ea90ec1b03f5ce2d54beb08ce4d596"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/history.json",
+      "bytes": 443223,
+      "sha256": "cfd6c4c7c0a3d45fab367c0ad5c3d98f3eeb3b560f8a66cbad49376c7159ce52"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/metrics.json",
+      "bytes": 8168,
+      "sha256": "d0f2ac26516e7eff5db77eb44a3b83f078a90f8d6834a075193e3a7319634261"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/predictions.csv",
+      "bytes": 7762,
+      "sha256": "c9d92ae8a7c8a36e880acb601abf454f220db9a97e44d6b2c2b6c1decbc4c075"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/progress.json",
+      "bytes": 6685,
+      "sha256": "90f8c9a7ca1b5d8fbd111f13f2f1e950905d7462340146a894f3d3a16bf40a50"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/provenance.json",
+      "bytes": 10000,
+      "sha256": "10f4dcb68c493da26ed8d400c559e5aee433b8cef2e20cecd01c557f0c90514c"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "c24629aea969548fbb056ac7f39d079f4b0e1d35cb527cae54f0fd6eafc6e318"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/validation_predictions.csv",
+      "bytes": 23617,
+      "sha256": "691ff057ecfaba1dc266163b359cd7d3b5e1eaf5a2adc261ebcd3e02faeaaa69"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/0/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/artifact_manifest.json",
+      "bytes": 2340,
+      "sha256": "8eb7d84a4b9a17d3e27354b93023bb313a032fe5796155bc2cda1b54f4089dfb"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/config.json",
+      "bytes": 3457,
+      "sha256": "43a06627f810c734b773fc6df3f248026ec5a7cb4b278c3375130b0eaeb364b1"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "4ea2299e0b1b09d7efb7c62c6960b437e0270f538f99c4999cf95668c7d28021"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/history.json",
+      "bytes": 443183,
+      "sha256": "195426a3660b46f3e76c6fa876cd67862b878f7120fc2767a1fb720e11b26f45"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/metrics.json",
+      "bytes": 8142,
+      "sha256": "f5fb383e2808f3abe4223db71884fc99a0ba59b9b282b73b27467b9d1cac7d92"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/predictions.csv",
+      "bytes": 7762,
+      "sha256": "d9168caba7b43d38e19a9e7af5eadac97bda697bac67a480ade0ec0f9b8a5c95"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/progress.json",
+      "bytes": 6685,
+      "sha256": "72ed18b9dfc3bf2a04f485e947cb0f9ccb047670df02e4c3449adaf3c9ecaf76"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/provenance.json",
+      "bytes": 9999,
+      "sha256": "8c3936185d32f99f6d526ad2063f439ee13837f9445e675639df4f41feecb173"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "66477b4deac574702c48319948ee4f99fa3b0032faddb113006b67e13008acbd"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/validation_predictions.csv",
+      "bytes": 23653,
+      "sha256": "d622d729e3946a382fabe39545766d2db76cab5e052d214b467242eeaa76c671"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/1/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/artifact_manifest.json",
+      "bytes": 2341,
+      "sha256": "bc4ca0b347cde0c5a26cc217c7ddf3e14008f2ce438fc80629d0ece8ae5334e4"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/config.json",
+      "bytes": 3457,
+      "sha256": "2f2dfad0943124a938d5e78636b1d7118c4a9f2fcdc5669a52ca9e06cd1cbc33"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "173724872327ea6e96eb5b7b6bb9ad7ae06facb2b56ca435bf948259bcdeb72f"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/history.json",
+      "bytes": 443210,
+      "sha256": "a13addc89321ecc4782f7d4623130feecd9073492050575760cd10156c671e4c"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/metrics.json",
+      "bytes": 8169,
+      "sha256": "2b89add56a1e9228f06e57b4fd021665b15b2037821d5a2180ef92401c096c97"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/predictions.csv",
+      "bytes": 7780,
+      "sha256": "69a238e5ad52c90330c8cfe3b1142c7a8228a08d970a4daa4d5106cc79a69c01"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/progress.json",
+      "bytes": 6685,
+      "sha256": "ad9a36ecd9c5f15b2ba57e24f76d4f461c5eb02c2a25887ba58f4152b597da38"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/provenance.json",
+      "bytes": 10000,
+      "sha256": "22bddfb301ae8c8545fdc235cafef8bf837ea04a0c837740717a3331af04e85f"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/train_stdout.txt",
+      "bytes": 2241,
+      "sha256": "3e2544d82f294e882320a246f86bae88945b3a5ee1862af285d7b94e98ccc04a"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/validation_predictions.csv",
+      "bytes": 23602,
+      "sha256": "31246bddb204c396d2b18e27e447b1a53c5f103405e0bc3076aa8cc7fe95b952"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/lucene-2.4/base/2/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "467d09a572b11bf3123bed062eb3b2bde928c2863cb5efe0495ec0fbe0460478"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/artifact_manifest.json",
+      "bytes": 2341,
+      "sha256": "99d86e99f91dd37950e031d14fe29e789337cc84d6b353a68d2a99fda868d91a"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/config.json",
+      "bytes": 3454,
+      "sha256": "8dcad5b9f8c89244f0ff731ce5aebffd7a6cecc58f2557a908fb9bfd1f75364f"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "7487327d252fcb3e1ecfbb9686a7780fe2f3f64ef96b7ca1d728f69bdb945c09"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/history.json",
+      "bytes": 443275,
+      "sha256": "dc1661216cfeafa52c5b4cc2e78e283cf4bc440ecfbceb2a6ee90db7e40a0937"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/metrics.json",
+      "bytes": 8042,
+      "sha256": "297d39499d828b063ce4d76b4aa4c0e794716a38e7578250a977955ff647eca6"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/predictions.csv",
+      "bytes": 10173,
+      "sha256": "e8570b942ea3b83bcec9867befd08894a2d98e66435b13e623af4fa3ca71f2b7"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/progress.json",
+      "bytes": 6679,
+      "sha256": "79863bc6e967e6ae1daed51ce068535109e12970436f3782a7fa03fd4191c6d8"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/provenance.json",
+      "bytes": 9988,
+      "sha256": "6f067dfe9b600d1442ab10793dbb2b7ff6f1af7b5cf4f999a5a70eb9da4d1690"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "e860a8b84eb2739d8ad04c23fb4f86bc23c8d4765cb6cbd06980cfbf1ad815cd"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/validation_predictions.csv",
+      "bytes": 23535,
+      "sha256": "c9f18e59f3e9dfd85544e760ddb31248505e505a16a5ffc9327d9e9bd3b299db"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/0/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/artifact_manifest.json",
+      "bytes": 2341,
+      "sha256": "a9f3bf4ace09c894f540c2272fba3dc3f4229e6afe992a0061935e7756ee3e88"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/config.json",
+      "bytes": 3454,
+      "sha256": "7095b0de88446da196642dcedc3b9e65129ff62233433177d77dc82a69a749d8"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "1c69e06e5b59103fcea3686e8defbc68a3768ee6711275e928a91f7ab17bfd65"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/history.json",
+      "bytes": 443312,
+      "sha256": "45c5b8ae8553e1cb0182cd4bcf1744638a0016e5714741dc7a6a43a0df700238"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/metrics.json",
+      "bytes": 8024,
+      "sha256": "87d60846ad59cad8ee306543686c5bfdbc6c5ae019d23244c6459b9d24b67ab6"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/predictions.csv",
+      "bytes": 10176,
+      "sha256": "6ec6b76773cbc665d32537ee71ebfe242f81b0bb9f3358414a9b8bce3ed63df0"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/progress.json",
+      "bytes": 6679,
+      "sha256": "79ac03882b622ba6a3ed1726ad73b1cfce5b1d4eb9f37dd068fe51b072e30784"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/provenance.json",
+      "bytes": 9988,
+      "sha256": "bd66372796ac181c0e8eac6f95c963bd1096d48e5bc0b65f2e7e898f93eed566"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "bfbffcb1941af6d10f34fb75c0bfa0b35dbc0f5e8bd5d0b2b6457496f018f4e2"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/validation_predictions.csv",
+      "bytes": 23527,
+      "sha256": "a1b9e69e6ae7f86a365bcc8fd3b3e362a2a99ac22bf5b4149db6f944bce76bf1"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/1/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/artifact_manifest.json",
+      "bytes": 2341,
+      "sha256": "5e2a3ffa513638cd9b7783b0678ac52f19072dbcd3a7920cf9c01030b20c7d9f"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/config.json",
+      "bytes": 3454,
+      "sha256": "74a1bb2eb60aeec5ae3a3e56846f57c7bfde62169aca86299cc1a07a48d0d950"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/data_audit.json",
+      "bytes": 67925,
+      "sha256": "750e9f3cd79cb3845094c64fa02b02f3cd681694fc8ef3626576c5cbc325abc1"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "9640b2243b4949d4a4e71725816ab760de786288b1215c0affb7ef7a212273bc"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/history.json",
+      "bytes": 443292,
+      "sha256": "3614da55e57461467e63e493872668275af5d2d0ae29e1fa190ece3e68bda4da"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/metrics.json",
+      "bytes": 8040,
+      "sha256": "7cc023f4173af0426cb84feeb60919be7fd1426ec4ef45795a1eed19d3638ea5"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/predictions.csv",
+      "bytes": 10185,
+      "sha256": "30b26dc0fe977af0882eaee7f0d4015772abe11f50c80af1cb1f4551b614437c"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/progress.json",
+      "bytes": 6679,
+      "sha256": "5f67c7518ebb33b028c7fd1cff617cede10e4d92bd92857246918213d46f910a"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/provenance.json",
+      "bytes": 9987,
+      "sha256": "58bba9e0b8dc6beb98fd4b36a951c020a2b12e4e31a435653b08cd1bcf263c83"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/resolved_training_config.json",
+      "bytes": 3416,
+      "sha256": "c4c57e176303e2579b1e61a18938ed33c613b04148b8da20940c337b92879f61"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "520cb7cc421e7682345ee59c535e2a0997b03bbaea39dbca3b408d2575e8baa6"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/validation_predictions.csv",
+      "bytes": 23512,
+      "sha256": "cac5845e464472cff9e3657e0310be98b5c02496328ca7655251078f62134d22"
+    },
+    {
+      "path": "comparison/feddp_uniform_teacher/poi-3.0/base/2/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "4c6bdf63451cee943b3ebd73ebab82140fddab6c21271b7a3ad19709d4bf5e18"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 260,
+      "sha256": "cd88327751d7eb3c8ffd42010e7158137b6773edba8b54bce5a054483011ea69"
+    },
+    {
+      "path": "config_schema_check.json",
+      "bytes": 660,
+      "sha256": "2233556b3fb7fe2d255f61e8ba5b23cd8ed09f088996b31ff4b5797f14a0f134"
+    },
+    {
+      "path": "delivery_check.json",
+      "bytes": 904,
+      "sha256": "c4902911ca1dcb7a4c1e0b2d4f1a19e02a8ea55da20e12ea06c5e7f531545137"
+    },
+    {
+      "path": "development_checks.json",
+      "bytes": 1171,
+      "sha256": "f010f49e23c5242cecd5f54a31df1977b4b4bbf6616e1640d14686156aaaa54c"
+    },
+    {
+      "path": "failures/alignment_frozen/attempt-01/artifact_manifest.json",
+      "bytes": 662,
+      "sha256": "70bda05ff4708d74428338ffb18c5c8d34f42f99c93fdbe893818b407c921c2f"
+    },
+    {
+      "path": "failures/alignment_frozen/attempt-01/failure.json",
+      "bytes": 646,
+      "sha256": "bc2314d978f6b241e48bffaf4ca8719c1e3f61f739435915551ae61ee52dbc85"
+    },
+    {
+      "path": "failures/alignment_frozen/attempt-01/original_failure.json",
+      "bytes": 610,
+      "sha256": "5a7a0427aa983a2dea5a8e4707fbf5db2c4c81203d1d92d87cf92b4071af34a6"
+    },
+    {
+      "path": "failures/alignment_frozen/attempt-01/train_stderr.txt",
+      "bytes": 986,
+      "sha256": "2c1ca3d2ba02e05c30f232de94c22ef4526abcd5e4e92e21b5d99792d2aaa8bf"
+    },
+    {
+      "path": "failures/alignment_frozen/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "6b82b275796b5bcfb3d155752c6d1f555dcb483e0df6ef98dc4da26b41915984"
+    },
+    {
+      "path": "hardware.json",
+      "bytes": 125,
+      "sha256": "f9c3e27618ffde700538949c5449e62fa64a07b1d7c1cdbd12299f28f9e3f475"
+    },
+    {
+      "path": "initial_alignment_check.json",
+      "bytes": 1302,
+      "sha256": "09f9e456c74bc3cb234af8dfe352ed2eaddd4088d930d6a19f2137ef907b7ea1"
+    },
+    {
+      "path": "mechanism_and_resume_checks.json",
+      "bytes": 2334,
+      "sha256": "642da4f026db345e763a692844501728bdc9ba7b328f808169c3503bfa911f08"
+    },
+    {
+      "path": "member03_runs.csv",
+      "bytes": 7109,
+      "sha256": "08cc472272845edba10746351b6b5dc12cbfa02717c27b703ce12e3b600a6fca"
+    },
+    {
+      "path": "member03_summary.csv",
+      "bytes": 2127,
+      "sha256": "7394e4a5a398f30f8490a713c2e38c05fa0934bbab760f32e185c6cda5f0dcc5"
+    },
+    {
+      "path": "prepare_delivery.py",
+      "bytes": 5086,
+      "sha256": "cef73ca35c78c602381ce2e7734aded862891fe8b0a329da50b60d3d43a9ab2f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4355,
+      "sha256": "67bb21ee3822e21de36fceb312bdf4a10a600a1cd4a060fe1a5cf8d83881f189"
+    },
+    {
+      "path": "run_index.csv",
+      "bytes": 3922,
+      "sha256": "d343da67d1deb7c6c9530dd74f94f5450bb02d4cfedb8b8df109255cca1755ce"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/config.json",
+      "bytes": 3121,
+      "sha256": "62eb42d1ded1af912f56151098b3bc5964fe894dec8cb506439f5921fb337d61"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/environment.txt",
+      "bytes": 366,
+      "sha256": "e145c91c75bcbec2996a37d2b22c2e2d392ca96db70c675bae45c1464f13bf7e"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/history.json",
+      "bytes": 983,
+      "sha256": "02f2e83a710f23533bcc189e4cfd8cfa07b283e9393038736a4aa9c3cc49c879"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/metrics.json",
+      "bytes": 4941,
+      "sha256": "511c22611f0c416b5caa860752922d9d333b5ae30622438d495e917f2a3606f4"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/predictions.csv",
+      "bytes": 7742,
+      "sha256": "74d813641c72df7480dd9cee59cf6e0c54b946aed29a38315376ce4079fb5204"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/progress.json",
+      "bytes": 3802,
+      "sha256": "6a1297eb89d3f72f3ca2e22179ec056ccede2d597c3642f46dbfcaf4e612d869"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/provenance.json",
+      "bytes": 4256,
+      "sha256": "4c10b9a1a48b885177153847d23a11d980ceb4e59474c9730ce063894c15dd46"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-01/validation_predictions.csv",
+      "bytes": 23622,
+      "sha256": "72f3988e9523cc9eee2853fe719c4771d21c1468a1c4f8af7e1ab06c792ceb1f"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/artifact_manifest.json",
+      "bytes": 2166,
+      "sha256": "0cf9d55614ae8f01c7bfd22b9ad7c7be840558ec05d8de7dd04fd48058217022"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/config.json",
+      "bytes": 3285,
+      "sha256": "de66834087a52a533fd36120fe5e35b8b4f59440a16f8a6b0f5bf918f6e908b7"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/final_model.pt",
+      "bytes": 1712,
+      "sha256": "d5fa95c535aa8372900784a1d01df54b27370f09fc79ef2665089ff9ab528816"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/history.json",
+      "bytes": 984,
+      "sha256": "cc106b29cdf45048077ae97952b64500bba0b75e61315a07101ce5d1bce5311d"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/metrics.json",
+      "bytes": 7999,
+      "sha256": "c10d1968a5f99d759cf4db3a4a9c565e4502d664f16db4fb6cb5de350fe4332e"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/predictions.csv",
+      "bytes": 7742,
+      "sha256": "74d813641c72df7480dd9cee59cf6e0c54b946aed29a38315376ce4079fb5204"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/progress.json",
+      "bytes": 6539,
+      "sha256": "9ffb87c5e3ef95e74c4d0231c9d35d81351b7772e069f1fab0c13477d9810c25"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/provenance.json",
+      "bytes": 9842,
+      "sha256": "353f550cb21e84f79fa4622ee1dd04ffa929374506156d2e2ebf1041e5487eab"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/train_stdout.txt",
+      "bytes": 86,
+      "sha256": "f1e909d369b41c3fd0c3cbbeada0a39fe30af597667bb69922873c33a6b4dd83"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/validation_predictions.csv",
+      "bytes": 23622,
+      "sha256": "72f3988e9523cc9eee2853fe719c4771d21c1468a1c4f8af7e1ab06c792ceb1f"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02/verification.json",
+      "bytes": 635,
+      "sha256": "d2f552b553619331707e4a1f6953fb28852268220e56bfe864479b066ace1a77"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/artifact_manifest.json",
+      "bytes": 2166,
+      "sha256": "da51604c630ea1eef1a32de68aef99a8f69ef78480cb57ed19a10e99ad3812d8"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/config.json",
+      "bytes": 3285,
+      "sha256": "de66834087a52a533fd36120fe5e35b8b4f59440a16f8a6b0f5bf918f6e908b7"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/final_model.pt",
+      "bytes": 1712,
+      "sha256": "d5fa95c535aa8372900784a1d01df54b27370f09fc79ef2665089ff9ab528816"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/history.json",
+      "bytes": 985,
+      "sha256": "565b80cd5c1db6924ab5b30e5e23f8ef0814367b6388d1f822d33f40de6ff820"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/metrics.json",
+      "bytes": 8000,
+      "sha256": "439ec229939eddb1617274afa0117f804c7da598ee344069c22a01d7edb5dd4f"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/predictions.csv",
+      "bytes": 7742,
+      "sha256": "74d813641c72df7480dd9cee59cf6e0c54b946aed29a38315376ce4079fb5204"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/progress.json",
+      "bytes": 6539,
+      "sha256": "85ba85c3c700eecc4b10f6a2da6a081bbaba3dbcd60cda29550c7c64344256e7"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/provenance.json",
+      "bytes": 9839,
+      "sha256": "d4d334e89a3d269e7952b395c033a6680e855029334b00fe9a3d580348e2d899"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/train_stdout.txt",
+      "bytes": 86,
+      "sha256": "1c8fe116e6f54c978ba012ac5fc95e62e5f0b3847290379d91dd76d61e1cd281"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/validation_predictions.csv",
+      "bytes": 23622,
+      "sha256": "72f3988e9523cc9eee2853fe719c4771d21c1468a1c4f8af7e1ab06c792ceb1f"
+    },
+    {
+      "path": "smoke/fedavg_lr/lucene-2.4/0/attempt-02-f1960745/verification.json",
+      "bytes": 635,
+      "sha256": "d552dde22bb372cc1d1b0bafd8fb54146e508b80714defffda88cff41053cf81"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/config.json",
+      "bytes": 3113,
+      "sha256": "de906f8b71142c5901458af90194cc6060f08190410c2c04b2b3c7a2fcc8f8d7"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/environment.txt",
+      "bytes": 366,
+      "sha256": "e145c91c75bcbec2996a37d2b22c2e2d392ca96db70c675bae45c1464f13bf7e"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/history.json",
+      "bytes": 17720,
+      "sha256": "b5759e9027d7b71450f86431f1899841516f211a29913e842451ad800575fa81"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/metrics.json",
+      "bytes": 5006,
+      "sha256": "92261436aeb2dd709d0c77b96bf4902b88d0556026b36706b23009296ac12619"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/predictions.csv",
+      "bytes": 17129,
+      "sha256": "5bfc858f85c3587fbd48e6a2badda7fafbd2a2cdff9c6dc843d946cb10e2a15c"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/progress.json",
+      "bytes": 3787,
+      "sha256": "74b249377e7a2d3457bf44fc029fffdb302b952617e6740956abfe8ee351933d"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/provenance.json",
+      "bytes": 4234,
+      "sha256": "ef3e8a75a7c994b5f634d033dd1ffb85519d47a88a03a5a646d31240a81aa17e"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-01/validation_predictions.csv",
+      "bytes": 21913,
+      "sha256": "08f40b3aa27562dc35b6a7b21c97cbab63d44e72c6319043e042567ca711bb8d"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/artifact_manifest.json",
+      "bytes": 2962,
+      "sha256": "e87162aca48f7f6729c5751e272406af8734ed4ef2c681c08ce5b193d0f91952"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/config.json",
+      "bytes": 3370,
+      "sha256": "b8703988994ac37b9f1e909eef3ef05e07c02e7ca208748c2108c8655c16ab84"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/final_model.pt",
+      "bytes": 1712,
+      "sha256": "e2914c7f1e6dc888b91f1c78e2f68ff574eb0c31ce8278827c7b5beaa383ab07"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/history.json",
+      "bytes": 17720,
+      "sha256": "674f28a87a064c80730f01fab859114fd4d1d1d81dd12f5dc6b2fbd8d280b66a"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/last10_native_metrics.json",
+      "bytes": 394,
+      "sha256": "1dd2ac5a99316b248d0355e413fe405136bfb8532c479ec6eac0cd53c0887c0f"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/metrics.json",
+      "bytes": 8169,
+      "sha256": "8a9dba86b601a3001f4d47b7cb7b5924e89881fc62abf4b87b43e2ae6cc077cd"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/predictions.csv",
+      "bytes": 17129,
+      "sha256": "5bfc858f85c3587fbd48e6a2badda7fafbd2a2cdff9c6dc843d946cb10e2a15c"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/predictions_round_1.csv",
+      "bytes": 12957,
+      "sha256": "188119fdeb0646e002e14fca95668897b7a05e217529f9a1125c585cfef461ec"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/predictions_round_2.csv",
+      "bytes": 12963,
+      "sha256": "40a16f6a17c968d4e227d9b20af70c3a192f59e87962167770c14dee17c6f9f2"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/progress.json",
+      "bytes": 6614,
+      "sha256": "1c07a3f30134eb3e0037bb3b918b4322ce9590c7b80059499a812628c8d7a9d1"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/provenance.json",
+      "bytes": 9907,
+      "sha256": "8f178be8ef5e33bbb2cfed9086f2aeebad83accf0db4df675cae05ec9b583200"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/round_1.pt",
+      "bytes": 1688,
+      "sha256": "04625b95c4c1b67eb0031ffca5dc33cefdeae31704103b3b8f0109c9ec356c03"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/round_2.pt",
+      "bytes": 1688,
+      "sha256": "f3015f4b5f6472990ecaae8dc4b151c5513e13aa43747576692a6049fba88869"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/train_stdout.txt",
+      "bytes": 80,
+      "sha256": "94df64ae03bbc1fdd4f0ba95195f35c21fa186c1338e72c3d902177aa54881d6"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/validation_predictions.csv",
+      "bytes": 21913,
+      "sha256": "08f40b3aa27562dc35b6a7b21c97cbab63d44e72c6319043e042567ca711bb8d"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02/verification.json",
+      "bytes": 635,
+      "sha256": "2a78b476b17b6d9246395f74006e7bab64c519dacca1a327e972baf0a502a4b2"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/artifact_manifest.json",
+      "bytes": 2962,
+      "sha256": "bf37d6c8a09a147ad6d4382fe78afe6307034674d6b04c891a9fd9247940cdd0"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/config.json",
+      "bytes": 3370,
+      "sha256": "b8703988994ac37b9f1e909eef3ef05e07c02e7ca208748c2108c8655c16ab84"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/final_model.pt",
+      "bytes": 1712,
+      "sha256": "e2914c7f1e6dc888b91f1c78e2f68ff574eb0c31ce8278827c7b5beaa383ab07"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/history.json",
+      "bytes": 17719,
+      "sha256": "503cc876e7b34fcc6f9e0be3ab1c54a03ef34b6e2add2e81a6199937022f5277"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/last10_native_metrics.json",
+      "bytes": 394,
+      "sha256": "1dd2ac5a99316b248d0355e413fe405136bfb8532c479ec6eac0cd53c0887c0f"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/metrics.json",
+      "bytes": 8168,
+      "sha256": "0ed5a1cac9a74c1f0a87034a089ab971b0d23fa1049942b8bacd96d1ee867ed2"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/predictions.csv",
+      "bytes": 17129,
+      "sha256": "5bfc858f85c3587fbd48e6a2badda7fafbd2a2cdff9c6dc843d946cb10e2a15c"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/predictions_round_1.csv",
+      "bytes": 12957,
+      "sha256": "188119fdeb0646e002e14fca95668897b7a05e217529f9a1125c585cfef461ec"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/predictions_round_2.csv",
+      "bytes": 12963,
+      "sha256": "40a16f6a17c968d4e227d9b20af70c3a192f59e87962167770c14dee17c6f9f2"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/progress.json",
+      "bytes": 6614,
+      "sha256": "8f5f33f79d667ad5e22edf78669f54493d50d36216ce0f8fdad0a7f6be8e8060"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/provenance.json",
+      "bytes": 9903,
+      "sha256": "6e947fbb39f66e61ff564f4a26eb438ff74853de3ab9ccf2bf292bfc5b79ab85"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/round_1.pt",
+      "bytes": 1688,
+      "sha256": "04625b95c4c1b67eb0031ffca5dc33cefdeae31704103b3b8f0109c9ec356c03"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/round_2.pt",
+      "bytes": 1688,
+      "sha256": "f3015f4b5f6472990ecaae8dc4b151c5513e13aa43747576692a6049fba88869"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/train_stdout.txt",
+      "bytes": 80,
+      "sha256": "daa95a4f9757f2e409c56dd649a99efae8d8daa13864772ebaed8d6c6ba91b2f"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/validation_predictions.csv",
+      "bytes": 21913,
+      "sha256": "08f40b3aa27562dc35b6a7b21c97cbab63d44e72c6319043e042567ca711bb8d"
+    },
+    {
+      "path": "smoke/feddp/ant-1.7/0/attempt-02-f1960745/verification.json",
+      "bytes": 635,
+      "sha256": "d823bbe9f7b0f00369960fdd9b2689aee7057d5d5e7f1c70dd37820dec38f4cf"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/config.json",
+      "bytes": 3145,
+      "sha256": "9f99d02c2a25e65db0275ecdd9607612d892aa4be4cd35b946bb4d0d9709db3a"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/environment.txt",
+      "bytes": 366,
+      "sha256": "e145c91c75bcbec2996a37d2b22c2e2d392ca96db70c675bae45c1464f13bf7e"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/history.json",
+      "bytes": 17724,
+      "sha256": "5f01783ec37b4774d45026d02e3aee5029c598f33b4e47ff22c0c4bc3378a9c6"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/metrics.json",
+      "bytes": 4991,
+      "sha256": "6d5145e7a6ff0dd9c4e407fb2dd52c4c81d34fd87c04745a7d9956ae254049c4"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/predictions.csv",
+      "bytes": 7737,
+      "sha256": "380470694e0d0936fd2f9f812f2fb7bad352455ec2d6461d18188a813408bab7"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/progress.json",
+      "bytes": 3838,
+      "sha256": "0fcf055631b2d3dc2ce96e5035b5023c0ea1a3f11b46bbec5a4bd2c5e075a277"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/provenance.json",
+      "bytes": 4304,
+      "sha256": "f8ad171714ac34c76d586177e78db8051f948df500efc9f3f65cbfeca71af2a6"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-01/validation_predictions.csv",
+      "bytes": 23581,
+      "sha256": "f1feb956c9606a3462a0465d4881ccd8e56f93cf247df7e721f29b1ec6e150f8"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/artifact_manifest.json",
+      "bytes": 2168,
+      "sha256": "c9167488ef63a680bba7daa056e45095c026c6918f1bcdd24e980b6715a6204f"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/config.json",
+      "bytes": 3410,
+      "sha256": "65715ae8d55383488584eb75fca2a25f93824f3ea0ee89dd2672da71e8705c13"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/final_model.pt",
+      "bytes": 1712,
+      "sha256": "387ec9e128bd00ab6300749886fe9f3eb8698ed69ec6104e64869f189db97edf"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/history.json",
+      "bytes": 17725,
+      "sha256": "2804a508e95edff7bb4407c1921a31d7eeebc6ad89d749d15e78917584393221"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/metrics.json",
+      "bytes": 8149,
+      "sha256": "67dec023529732040053d15686891a48ebdedfcaffafa6586137d14b144f63c8"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/predictions.csv",
+      "bytes": 7737,
+      "sha256": "380470694e0d0936fd2f9f812f2fb7bad352455ec2d6461d18188a813408bab7"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/progress.json",
+      "bytes": 6676,
+      "sha256": "846b81901b8efde02a192903a0c6597c1253aa594dbc48ef028decf0919fdc56"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/provenance.json",
+      "bytes": 9990,
+      "sha256": "86693e1be96eec7afc25c664b0ba44dbe33186b5acb87fac8d5eb91f7d6ede3d"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/train_stdout.txt",
+      "bytes": 86,
+      "sha256": "466f18da65272b1a1d28c6f887a9d1103bca88ac1ec957a57db413673cfad2e5"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/validation_predictions.csv",
+      "bytes": 23581,
+      "sha256": "f1feb956c9606a3462a0465d4881ccd8e56f93cf247df7e721f29b1ec6e150f8"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02/verification.json",
+      "bytes": 635,
+      "sha256": "d2f552b553619331707e4a1f6953fb28852268220e56bfe864479b066ace1a77"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/artifact_manifest.json",
+      "bytes": 2168,
+      "sha256": "3a7fd7cf9e264e85a1205de0142bd12e32e35e6da8963c8d8bdfc9dd6588802c"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/config.json",
+      "bytes": 3410,
+      "sha256": "65715ae8d55383488584eb75fca2a25f93824f3ea0ee89dd2672da71e8705c13"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/data_audit.json",
+      "bytes": 68131,
+      "sha256": "a7216de509dedab3b95b129932e11832046da6b943db359f4afd006acb04da51"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/final_model.pt",
+      "bytes": 1712,
+      "sha256": "387ec9e128bd00ab6300749886fe9f3eb8698ed69ec6104e64869f189db97edf"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/history.json",
+      "bytes": 17724,
+      "sha256": "70bf205679a1556c5aaf202a04f38b100bb6d7a9eb34c724416b1ae6ec8d5ad9"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/metrics.json",
+      "bytes": 8149,
+      "sha256": "4c5286b7bdebbbb6cab40e94dfde059cadf3694616c817bfe785f252e6eb2757"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/predictions.csv",
+      "bytes": 7737,
+      "sha256": "380470694e0d0936fd2f9f812f2fb7bad352455ec2d6461d18188a813408bab7"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/progress.json",
+      "bytes": 6676,
+      "sha256": "e7735d82ecfd898161556262eb9a51875e46d58aff5f4eaabb5da204892fe5f9"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/provenance.json",
+      "bytes": 9988,
+      "sha256": "c9dd554d00538f6d668aca93adbb8b2e60f328bc4450af00a11cb696a8d0df44"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/train_stdout.txt",
+      "bytes": 86,
+      "sha256": "f7368fac78727ed42ce274ef4082e484f895ce10e88257008e2440190380997f"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/validation_predictions.csv",
+      "bytes": 23581,
+      "sha256": "f1feb956c9606a3462a0465d4881ccd8e56f93cf247df7e721f29b1ec6e150f8"
+    },
+    {
+      "path": "smoke/feddp_uniform_teacher/lucene-2.4/0/attempt-02-f1960745/verification.json",
+      "bytes": 635,
+      "sha256": "d552dde22bb372cc1d1b0bafd8fb54146e508b80714defffda88cff41053cf81"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/artifact_manifest.json",
+      "bytes": 5667,
+      "sha256": "154917060feed7f42c7192d8bc3850171ca89f5ccc36dd14e75acb9c5f219cc7"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/config.json",
+      "bytes": 3421,
+      "sha256": "c6fa558d33059f7bee5445e7f318b1b7d10709dcede7fd534b2132bb5d0344d2"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "9844abf923ddbbf1502d6ec0ddb7f3fd4c102372b524e212cf8f7ea3f155843f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/history.json",
+      "bytes": 443359,
+      "sha256": "4a50231131c839790ad1d50889c8d3c81f800e068347641479974883205f0af6"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/last10_native_metrics.json",
+      "bytes": 1976,
+      "sha256": "779a35ca1610ee0829adf28cd2fd4ddecf8bd6be75fd935b025fc67e8879ba45"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/metrics.json",
+      "bytes": 8190,
+      "sha256": "a4582c067c1410e0f9c80f573a244ef7ba693ff1c59eeb12fc2f2efb3d4f99fc"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions.csv",
+      "bytes": 17180,
+      "sha256": "4c93c9b7e66fa9b849e1fb4d06ddd1a482d97cf808244ea53258cf9d6e42488e"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_41.csv",
+      "bytes": 12992,
+      "sha256": "77ee10dae946a0466dd9d67446eb1d0e4304b0feab35a73072ff390c4b98bcb3"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_42.csv",
+      "bytes": 12979,
+      "sha256": "40f58dcbfed3c4d876c96b5e00f275099f889ba094465c95490d19960bc8b1a9"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_43.csv",
+      "bytes": 13004,
+      "sha256": "d66ff65ce7c7b066c876a6054626a004109530b14ea4e4192a14c01672c82ef8"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_44.csv",
+      "bytes": 12993,
+      "sha256": "b9764667c042393e065eb3b96111b612497ceeb4e60f5e42b3aa8243ca79b1d7"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_45.csv",
+      "bytes": 13012,
+      "sha256": "bbc5af0373c06daa45b49c30fa519488a11c5bbd9e71fa64fbe6320fad1bf40a"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_46.csv",
+      "bytes": 13013,
+      "sha256": "8a5dd1a79c4cf1603ea0bc24db98c02e2daaa1a3b3ce90e991ebfc748249fe6d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_47.csv",
+      "bytes": 13005,
+      "sha256": "d3d6d945574ba4221c680e0419dae90b5e9a07692a16730c0d7eedd5a8bf49d7"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_48.csv",
+      "bytes": 13025,
+      "sha256": "d46b46b4a2570c8a524d8bd524162989a04d9bfa34f8861e80650bb8533e6732"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_49.csv",
+      "bytes": 12992,
+      "sha256": "cf7176a68299cc3d123860a4e3d7af37806e6486962f4da8e2c0262be1cf95d0"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/predictions_round_50.csv",
+      "bytes": 13014,
+      "sha256": "3f507c65346ff28ce1625b3a0cb125d73acbb9685bb9459906eb58adbc530eb3"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/progress.json",
+      "bytes": 6630,
+      "sha256": "4b1605790f903dd9b6099989d40897c48ec9c452bf40657c6e14302cf37041f3"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/provenance.json",
+      "bytes": 9931,
+      "sha256": "3f0916538ffbf539e02567b3ef78852bae4a05e92664beaf37a8801f008d3b45"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/resolved_training_config.json",
+      "bytes": 3383,
+      "sha256": "4dc08e56a288b95a1daf20094477bc55c157356a98501bf403950d2ce67fb64f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_41.pt",
+      "bytes": 1694,
+      "sha256": "14ae5c810a56d3f823c730848946e7726430c287b286c20baaf3474e5838e68d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_42.pt",
+      "bytes": 1694,
+      "sha256": "106ea34079750f3923e707bd755928cf339e54ccf5310ee65ae897620c16af74"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_43.pt",
+      "bytes": 1694,
+      "sha256": "1a02f8d48bf3d962c8955d398d383a9b5379ffcc87c9b2cd28abc1efd069464d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_44.pt",
+      "bytes": 1694,
+      "sha256": "755e80a32cde1d9e68832f0bb329a2e0271683a38f1b60373406a92d4cd31b64"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_45.pt",
+      "bytes": 1694,
+      "sha256": "a2fb8d136920981ae398f2f10f6bfbe0fec0ad291467c81fb7f7b981ace46cab"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_46.pt",
+      "bytes": 1694,
+      "sha256": "cb7940b1b679b493c62077e688bb14e5a56106741206cf908dc51316822de860"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_47.pt",
+      "bytes": 1694,
+      "sha256": "9441ee38a34bab1ad713ec9b44dac4772654ccd45c5a9a0cd7c4c8d369c01b47"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_48.pt",
+      "bytes": 1694,
+      "sha256": "393ebe47afbdb8348ece7946afcff2e924b49ff38b62db7a8001db52878833eb"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_49.pt",
+      "bytes": 1694,
+      "sha256": "527ccec4f02041a4dc0398651d003c2c4a527b3808cc402d98471d3538531912"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/round_50.pt",
+      "bytes": 1694,
+      "sha256": "023ac98416fcb557e0ede4a5e7ee7dc3592c93eccca93883202791f5d287ae5f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "2cf0c1d82155fbbdac52500bac738f8b38217dca98dcf9b149df0b7ff8766e09"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/validation_predictions.csv",
+      "bytes": 21988,
+      "sha256": "d1457ef877ce9d275dc4eaaaaf9e863d90e062e891558654aa518c69f19120b4"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/0/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "87007fe365b82a632c11878c311c62873cd4915425260e4d534fc05051cb1eb5"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/artifact_manifest.json",
+      "bytes": 5667,
+      "sha256": "1ef42e9470d916102115be12ef41182baea0db5b8bbc455f8dd2d3b95da35feb"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/config.json",
+      "bytes": 3421,
+      "sha256": "8376d49c0441b406012ed7a21af7fc618f7c87cbb4838ef815f871658e71fc6d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "ad8c339ad81e289ba4011c84176c46263151c50422e23095c3597b300b921118"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/history.json",
+      "bytes": 443445,
+      "sha256": "943ca796237d2a3a3dce1518152105b1e7d3448105b646262f8d2d55b03d68a7"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/last10_native_metrics.json",
+      "bytes": 1937,
+      "sha256": "0c429a35e9de6d3bf56ee2ca619f8f72df471616e71674f83a49c8382acc933b"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/metrics.json",
+      "bytes": 8184,
+      "sha256": "71e30fba65885c590d98f5acaa1fb158c52274b340914e649eabdd277de7110a"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions.csv",
+      "bytes": 17188,
+      "sha256": "b661bf3d5a56e4a35fec1490fbb39f668c787563d90e8e8c4d165eb7197f9d36"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_41.csv",
+      "bytes": 13008,
+      "sha256": "68968a692f85674593a2c120522a912b4d0ecb8ca3edd444b6befe46450b088a"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_42.csv",
+      "bytes": 13019,
+      "sha256": "d2238e0badbaea09a1cc60f597ee154f66ada4fbd1efc7b1d1d80c16cc1e0ae2"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_43.csv",
+      "bytes": 13014,
+      "sha256": "c428b1fa93043a0abfea9669ede4f0087d66a4c0c54e76d1382cb704aa2f7071"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_44.csv",
+      "bytes": 13042,
+      "sha256": "2211534c4c72eeee679b59c5d508764b00941717b0a9eb3e353278e181da2f16"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_45.csv",
+      "bytes": 13017,
+      "sha256": "6a8e466cf24d4ea557cfa2914a64b7472b971d32e8e949566e044e677878dff1"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_46.csv",
+      "bytes": 13031,
+      "sha256": "70121a106bdf5809e0681ff0300a445da6207fcae3984f2a19039af1ccc22823"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_47.csv",
+      "bytes": 12999,
+      "sha256": "c4a5f9b98cb810f60bc0ab4464fd29cfc2517ff021fcf9ffe7ae2258a675184e"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_48.csv",
+      "bytes": 13036,
+      "sha256": "a162fdfeb76dbf45ef77b98cbe5f8c3d89f85b1bc6f4b6cfc7825b04d1db8c00"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_49.csv",
+      "bytes": 13034,
+      "sha256": "b876ff74626ae89f167716102387cc178b3c829a2ca3e8bf012860f9db77cbb8"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/predictions_round_50.csv",
+      "bytes": 13022,
+      "sha256": "c3ecdc49454cf2f3290a5efcfd4a4d40851f19b156d1e7ddb211265db88e7709"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/progress.json",
+      "bytes": 6630,
+      "sha256": "f9f49c9b885f69387ebceb2d7716e95115401e7fe4defc43679add4ce42fa42c"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/provenance.json",
+      "bytes": 9930,
+      "sha256": "fc131fdd48efe6f4acff22199e1d4c5979255566e34cc6a146970b7284922d8c"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/resolved_training_config.json",
+      "bytes": 3383,
+      "sha256": "4dc08e56a288b95a1daf20094477bc55c157356a98501bf403950d2ce67fb64f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_41.pt",
+      "bytes": 1694,
+      "sha256": "4a993b38c1e09fa0e479853a5c3d06ed3106309eca61ea1fbf1ff86d1548e78e"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_42.pt",
+      "bytes": 1694,
+      "sha256": "816ac42e854f45fdaca7f3efe721992d49dbd53be2a34cfd1630aa0b3ef1d805"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_43.pt",
+      "bytes": 1694,
+      "sha256": "7ce51d0ebda3dc6651377f4fd2833b672bc1b813641824d6646b6ceb8fc8939e"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_44.pt",
+      "bytes": 1694,
+      "sha256": "cde0a72ea08c61cb9339bc608143eafd2df28a7032054b49be5aa09790ea0ee9"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_45.pt",
+      "bytes": 1694,
+      "sha256": "275347333874d88477690b9aea26f744d3c82da55165aa5a51e997433907a474"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_46.pt",
+      "bytes": 1694,
+      "sha256": "e8bf4f51c4b7daa77120fa7783a4648257c8238ed74a82e48ce74770da15e819"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_47.pt",
+      "bytes": 1694,
+      "sha256": "f95c001f1773479272a094527830e72e0495ce151732f81e9e25934a642c6ee9"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_48.pt",
+      "bytes": 1694,
+      "sha256": "6d688498abbb357ee468d48783336295f18bc4eeda182d6eba1cfa335e0e4804"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_49.pt",
+      "bytes": 1694,
+      "sha256": "ba1fcdbfe51eb30b242fe8854e19cc51621f93e99f026efe46ca376fae91ae3b"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/round_50.pt",
+      "bytes": 1694,
+      "sha256": "85ea8a301383d3a2467a9f3abe2d1650deb5a6ae3229b2864b5073c37d2e94d3"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "d14b0eba19bc119c0fdcec6a5af0e32281f9e3d70e2f0a87858a0f016e1873ec"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/validation_predictions.csv",
+      "bytes": 21952,
+      "sha256": "933e823c435f40378b1a095fc5ac33c248ea9aeebac5a15ba04a683d9f64d53d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/1/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "87007fe365b82a632c11878c311c62873cd4915425260e4d534fc05051cb1eb5"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/artifact_manifest.json",
+      "bytes": 5667,
+      "sha256": "d1b2144440606a3565e9a5ac09da5ffd49da2bbc90203c19b9b7bfcb76d764f7"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/config.json",
+      "bytes": 3421,
+      "sha256": "407763ef02a97f3d2908f50f90d7425ef3ecf8b8c85b5d8fc695764ee1eccecc"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/data_audit.json",
+      "bytes": 67857,
+      "sha256": "1864d2e15c549fe0b3cd7f82f35a4f273f9bbcb4164c46a01b6f6909af32bc75"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/environment.txt",
+      "bytes": 460,
+      "sha256": "b284ee4d6732a1def6d3d7f482228a67a36df126b4e1b24c91f5ba82a948ed05"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/final_model.pt",
+      "bytes": 1712,
+      "sha256": "a17fde14d5c0fa59032b06265b4851f6314bef7d5fb8fbe504ba991939a54e15"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/history.json",
+      "bytes": 443327,
+      "sha256": "b0a7615a07511ba6042220660cdb2ad0f93c496273b82c8ad4977e368a5db46f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/last10_native_metrics.json",
+      "bytes": 1973,
+      "sha256": "9019dfc4f2900bd551e018a3cdf9e39e1b6405997fb9f410ba7ea145b86d1141"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/metrics.json",
+      "bytes": 8176,
+      "sha256": "db00142a87d657c51c0e74ac94d3695a507f7481a4722f51f51c6b42a58000e6"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions.csv",
+      "bytes": 17200,
+      "sha256": "1cdf33a4327edc018955cd3644770839e1091e544446d2bb3cffd346001d6854"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_41.csv",
+      "bytes": 13018,
+      "sha256": "d7cc72aaef53c7d3d75d9bbca34efcf5c69895b8ddd87f13902a6784c79d7cb5"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_42.csv",
+      "bytes": 13019,
+      "sha256": "38e1d952e7842f33e6675f397e9c1a1a3db1927dfcf5746f6d7a4f71057b2106"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_43.csv",
+      "bytes": 13009,
+      "sha256": "901a0c2a0b69133402d93fe7c2e6930945824d14620a78c9856a8b0dc985e9fc"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_44.csv",
+      "bytes": 13023,
+      "sha256": "d50cac20500976046f88bcfc61ee90c54841fd8cfaf9fa7440f9083ab32361af"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_45.csv",
+      "bytes": 13017,
+      "sha256": "48271f4e7b41c0611ade5d6cd0c4641f6b50a8de4ada97e3cca9ca79f5ab3448"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_46.csv",
+      "bytes": 13003,
+      "sha256": "a3ac601a6142a8db574bab4e0ccfb000b34f4af7e5d1c3bf7ea70c95bd1954a5"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_47.csv",
+      "bytes": 13002,
+      "sha256": "6d14dd6ac5446ab441653750e770b20c7d48dd33cb9876638a7da9f9a50a524c"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_48.csv",
+      "bytes": 13019,
+      "sha256": "1dc6161143cf0ba949a5e5c2384f69ed13104258bfd7e8ba3826a73ba4c3ad64"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_49.csv",
+      "bytes": 13002,
+      "sha256": "dde2a3274711728d996e8bf9355789e9f3a2e45b332965169bb65b87cdf3e10f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/predictions_round_50.csv",
+      "bytes": 13034,
+      "sha256": "3d4dc5a6b79982d4fe4aa09816de3c85dec52699a6e904ed5256c165787ff2f0"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/progress.json",
+      "bytes": 6630,
+      "sha256": "ff682175eee56c315b0860343f388130675396b1a88b9f54130259ce3a198d64"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/provenance.json",
+      "bytes": 9931,
+      "sha256": "1878cda181622c5bbf4e79235a4f9b160e89ef7cc2447ee3252b6e89ad36298f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/resolved_training_config.json",
+      "bytes": 3383,
+      "sha256": "4dc08e56a288b95a1daf20094477bc55c157356a98501bf403950d2ce67fb64f"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_41.pt",
+      "bytes": 1694,
+      "sha256": "7c6598eb2b99e575718b0bdf41fe7adffc37abdc516ec827f45e50542fdc3b3d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_42.pt",
+      "bytes": 1694,
+      "sha256": "532530dd30cf68ac3c40bd333c4ff061c679ffb3cab4389269a55f9e03371943"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_43.pt",
+      "bytes": 1694,
+      "sha256": "7b2c9b4e4e13e7b5430d886722907c69eefd6a1f876c6983d970a1e8c5ca9c8e"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_44.pt",
+      "bytes": 1694,
+      "sha256": "8b2141e999afcc34723904a5cc2605c40e14c7e2714d3b0ebd591748cbf24d97"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_45.pt",
+      "bytes": 1694,
+      "sha256": "f7f900e3efe55b762e0d0cd21674bf0760a5a684ce3debc89c3afb61562cabe6"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_46.pt",
+      "bytes": 1694,
+      "sha256": "edeed4f19e8f6c5c40e693f3a88682ecdc17931ae4685816e1abc1612a890909"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_47.pt",
+      "bytes": 1694,
+      "sha256": "f2aef142a9c753ea496b4609db26e07acc3053239cca75885cfd29b1b4a38a7d"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_48.pt",
+      "bytes": 1694,
+      "sha256": "c0060327b71d9ad35e58e942bed1f06a324f66a8615cce1584831afe4aa64ea1"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_49.pt",
+      "bytes": 1694,
+      "sha256": "b75eabd5a3fca0e58d051078fed1b5729ef54f3924ecd8f68f763354b2368a41"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/round_50.pt",
+      "bytes": 1694,
+      "sha256": "032d27ed6426aa19b17115a0ad594d04ae2f27ef5dd47e0ffacb795500ada346"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/train_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/train_stdout.txt",
+      "bytes": 2091,
+      "sha256": "58757984c3212c80b2d352bfb395a8855926bcd74d0031fcb3620f847afcdc39"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/validation_predictions.csv",
+      "bytes": 21964,
+      "sha256": "a0f0dc444e87f502ef5d74b9b54059c3eb1d7051f0a6d20844bd11455133c0ea"
+    },
+    {
+      "path": "tuning/feddp/ant-1.7/distill_epochs_5/2/attempt-01/verification.json",
+      "bytes": 636,
+      "sha256": "87007fe365b82a632c11878c311c62873cd4915425260e4d534fc05051cb1eb5"
+    }
+  ],
+  "training_completed": 15,
+  "team_acceptance": "pending"
+}

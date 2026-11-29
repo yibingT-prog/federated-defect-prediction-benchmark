@@ -1,0 +1,127 @@
+{
+  "member": 3,
+  "protocol_id": "course-member03-candidate-v1",
+  "total": 15,
+  "tasks": [
+    {
+      "method": "fedavg_lr",
+      "target": "lucene-2.4",
+      "config_id": "base",
+      "seed": 0,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "fedavg_lr",
+      "target": "lucene-2.4",
+      "config_id": "base",
+      "seed": 1,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "fedavg_lr",
+      "target": "lucene-2.4",
+      "config_id": "base",
+      "seed": 2,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "lucene-2.4",
+      "config_id": "base",
+      "seed": 0,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "lucene-2.4",
+      "config_id": "base",
+      "seed": 1,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "lucene-2.4",
+      "config_id": "base",
+      "seed": 2,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "fedavg_lr",
+      "target": "poi-3.0",
+      "config_id": "base",
+      "seed": 0,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "fedavg_lr",
+      "target": "poi-3.0",
+      "config_id": "base",
+      "seed": 1,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "fedavg_lr",
+      "target": "poi-3.0",
+      "config_id": "base",
+      "seed": 2,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "poi-3.0",
+      "config_id": "base",
+      "seed": 0,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "poi-3.0",
+      "config_id": "base",
+      "seed": 1,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp_uniform_teacher",
+      "target": "poi-3.0",
+      "config_id": "base",
+      "seed": 2,
+      "purpose": "comparison",
+      "rounds": 50
+    },
+    {
+      "method": "feddp",
+      "target": "ant-1.7",
+      "config_id": "distill_epochs_5",
+      "seed": 0,
+      "purpose": "tuning",
+      "rounds": 50
+    },
+    {
+      "method": "feddp",
+      "target": "ant-1.7",
+      "config_id": "distill_epochs_5",
+      "seed": 1,
+      "purpose": "tuning",
+      "rounds": 50
+    },
+    {
+      "method": "feddp",
+      "target": "ant-1.7",
+      "config_id": "distill_epochs_5",
+      "seed": 2,
+      "purpose": "tuning",
+      "rounds": 50
+    }
+  ]
+}

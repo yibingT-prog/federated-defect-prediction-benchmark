@@ -1,0 +1,10 @@
+{
+  "training_completed": 15,
+  "member03_verification_passed": 15,
+  "team_acceptance": "pending",
+  "public_frozen_commit": null,
+  "code_state": {
+    "code_commit": "bb08b9727c1a727ea5573da5be94ed7357bc4695",
+    "training_code_dirty": false
+  }
+}

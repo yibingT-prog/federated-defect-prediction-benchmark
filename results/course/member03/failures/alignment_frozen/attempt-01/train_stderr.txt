@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\code\ai_lab\federated-defect-prediction-benchmark\experiments\homogeneous\feddp-resource-20261116\train.py", line 161, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\code\ai_lab\federated-defect-prediction-benchmark\experiments\homogeneous\feddp-resource-20261116\train.py", line 132, in main
+    torch_save(folder/'checkpoint.pt',state)
+  File "C:\code\ai_lab\federated-defect-prediction-benchmark\experiments\homogeneous\feddp-resource-20261116\common.py", line 21, in torch_save
+    torch.save(obj,tmp); os.replace(tmp,path)
+                         ^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] ¾Ü¾ø·ÃÎÊ¡£: 'C:\\code\\ai_lab\\federated-defect-prediction-benchmark\\outputs\\course\\member03\\alignment\\frozen\\ant-1.7\\0\\checkpoint.tmp' -> 'C:\\code\\ai_lab\\federated-defect-prediction-benchmark\\outputs\\course\\member03\\alignment\\frozen\\ant-1.7\\0\\checkpoint.pt'

@@ -1,0 +1,44 @@
+[
+  {
+    "local_loss": 0.6462298108136123,
+    "kd_loss": null,
+    "public_indices": [],
+    "alpha_min": null,
+    "alpha_max": null,
+    "aggregation_sample_counts": {
+      "ant-1.7": 934,
+      "ivy-2.0": 492,
+      "jedit-4.0": 370,
+      "log4j-1.0": 164,
+      "poi-3.0": 458,
+      "synapse-1.2": 280,
+      "tomcat": 1254,
+      "velocity-1.6": 240,
+      "xalan-2.4": 1006,
+      "xerces-1.3": 602
+    },
+    "round": 1,
+    "seconds": 2.899930953979492
+  },
+  {
+    "local_loss": 0.6103487476078376,
+    "kd_loss": null,
+    "public_indices": [],
+    "alpha_min": null,
+    "alpha_max": null,
+    "aggregation_sample_counts": {
+      "ant-1.7": 934,
+      "ivy-2.0": 492,
+      "jedit-4.0": 370,
+      "log4j-1.0": 164,
+      "poi-3.0": 458,
+      "synapse-1.2": 280,
+      "tomcat": 1254,
+      "velocity-1.6": 240,
+      "xalan-2.4": 1006,
+      "xerces-1.3": 602
+    },
+    "round": 2,
+    "seconds": 0.8866827487945557
+  }
+]

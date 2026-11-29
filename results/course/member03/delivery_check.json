@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "training_completed": 15,
+  "comparison_runs": 12,
+  "tuning_runs": 3,
+  "rounds_per_run": 50,
+  "member03_verification_passed": 15,
+  "failed_assigned_runs": 0,
+  "training_code_commit": "bb08b9727c1a727ea5573da5be94ed7357bc4695",
+  "team_acceptance": "pending",
+  "public_frozen_commit": null,
+  "config_metadata": "target/seed copied from original task identity; original resolved config preserved",
+  "summary": "three seeds per group; sample standard deviation ddof=1; no test-based selection",
+  "required_files": [
+    "config.json",
+    "provenance.json",
+    "environment.txt",
+    "history.json",
+    "progress.json",
+    "data_audit.json",
+    "validation_predictions.csv",
+    "predictions.csv",
+    "metrics.json",
+    "verification.json",
+    "train_stdout.txt",
+    "train_stderr.txt",
+    "artifact_manifest.json",
+    "final_model.pt"
+  ]
+}

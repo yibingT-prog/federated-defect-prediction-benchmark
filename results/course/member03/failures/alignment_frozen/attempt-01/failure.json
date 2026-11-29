@@ -1,0 +1,14 @@
+{
+  "purpose": "alignment",
+  "target": "ant-1.7",
+  "seed": 0,
+  "status": "recovered_by_resume",
+  "failure_round": 22,
+  "last_saved_round": 21,
+  "cause": "PermissionError WinError 5 replacing checkpoint.tmp with checkpoint.pt",
+  "handling": "Resumed unchanged frozen trainer from round 21; completed round 50; current frozen/course predictions exactly equal",
+  "affected_assigned_runs": 0,
+  "evidence": "results/course/member03/initial_alignment_check.json",
+  "retry_directory": "outputs/course/member03/alignment/frozen/ant-1.7/0",
+  "notes": "Original error and resumed console output retained; no failed comparison or tuning tasks."
+}
