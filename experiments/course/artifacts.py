@@ -65,7 +65,14 @@ def verify(folder):
     _, task, clients, target, public, audit = load_data(m['target'])
     history = read(folder/'history.json')
     assert [h['round'] for h in history] == list(range(1, cfg['rounds'] + 1))
-    assert cfg == m['identity']['config'] and cfg['method'] == m['method']
+    recorded_config = m['identity']['config']
+    # Earlier run identities recorded target/seed outside the training config.
+    # Delivery may add those two CLI metadata fields, never change parameters.
+    assert set(cfg) - set(recorded_config) <= {'target', 'seed'}
+    assert {k: cfg[k] for k in recorded_config} == recorded_config
+    assert cfg.get('target', m['target']) == m['target']
+    assert cfg.get('seed', m['seed']) == m['seed']
+    assert cfg['method'] == m['method']
     assert m['identity']['inputs'] == input_manifest(m['target'])
     assert set(clients).isdisjoint({m['target'], task['public']})
     assert task['public'] == 'camel-1.6' and len(clients) == 10

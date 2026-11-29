@@ -64,6 +64,8 @@ def main():
         cfg.update(CONFIGS[args.config_id])
     cfg['rounds']=rounds
     cfg['purpose']=args.purpose
+    cfg['target']=args.target
+    cfg['seed']=args.seed
     cfg['source_protocol_id']=cfg['protocol_id']
     cfg['protocol_id']='course-member03-candidate-v1'
     cfg['weight_decay']=0.01

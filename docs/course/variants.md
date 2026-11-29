@@ -46,3 +46,9 @@ checks 对三种方法分别比较 2 轮连续运行和 1+1 轮中断续跑，�
 本工作流不宣称已完成组长的 33 条历史复用审计、公共合并和全组冻结，也不宣称替代组员五验收。结果执行完成与全组正式接受分别记录；后续若公共版本改变训练行为，应按团队统一决定补跑，并保留当前尝试。
 
 2026-11-29：冻结版对照 attempt-01 在检查点原子替换时出现 WinError 5，保留在 outputs/course/member03/alignment/frozen/ant-1.7/0/。课程版新增有界原子替换重试；不改动训练数值逻辑。修订后的检查与训练写入 outputs/course/member03-v2/，旧检查与尝试全部保留。
+
+## 交付元数据补齐
+
+15 次训练实际使用提交 bb08b9727c1a727ea5573da5be94ed7357bc4695。训练后交付整理仅在 config.json 中补齐原已记录于 identity/命令中的 target 和 seed；原配置另存 resolved_training_config.json，训练身份、实际代码 SHA、参数和预测不改写。核验器允许这两个已核对的 CLI 元数据补充项，并拒绝训练参数变更。后续训练器也直接把 target/seed 写入 config.json。此修订不改变优化、本地训练、聚合、教师、蒸馏或随机状态处理。
+
+精确重放历史运行时，以 provenance.json 的实际训练提交为准；交付提交可以晚于训练提交。各次 verification.json 记录实际执行的核验器源文件 SHA。
