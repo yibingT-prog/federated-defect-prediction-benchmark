@@ -1,0 +1,11 @@
+{
+  "round": 50,
+  "total": 50,
+  "updated_unix": 1795518100.2452536,
+  "identity": {
+    "fingerprint": "f613ae6b8fec1cf490c2b20e06bc38f76fe7292ec66490103a64d4b37e49d6ba",
+    "target": "synapse-1.2",
+    "seed": 6,
+    "rounds": 50
+  }
+}

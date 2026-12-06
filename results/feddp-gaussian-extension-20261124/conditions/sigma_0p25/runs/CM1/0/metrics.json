@@ -1,0 +1,52 @@
+{
+  "experiment_type": "privacy_utility_tradeoff_extension",
+  "privacy_condition": "sigma_0p25",
+  "identity": {
+    "fingerprint": "f613ae6b8fec1cf490c2b20e06bc38f76fe7292ec66490103a64d4b37e49d6ba",
+    "target": "CM1",
+    "seed": 0,
+    "rounds": 50
+  },
+  "method": "feddp",
+  "family": "NASA",
+  "target": "CM1",
+  "seed": 0,
+  "rounds": 50,
+  "threshold": 0.49999999999999994,
+  "metrics": {
+    "ROC_AUC": 0.7188805346700083,
+    "MCC": 0.2249952367861805,
+    "Recall": 0.8333333333333334,
+    "G_mean": 0.6466286839993725,
+    "F1": 0.319634703196347,
+    "CostEffect@5": 0.1875238095238096,
+    "Popt@5": 0.2779152107506781,
+    "CostEffect@10": 0.28421768707482997,
+    "Popt@10": 0.32708459471472945,
+    "CostEffect@20": 0.38095238095238093,
+    "Popt@20": 0.352119064790352,
+    "CostEffect@40": 0.5238095238095238,
+    "Popt@40": 0.39738879084049145
+  },
+  "native_threshold_metrics": {
+    "ROC_AUC": 0.7188805346700083,
+    "MCC": 0.2249952367861805,
+    "Recall": 0.8333333333333334,
+    "G_mean": 0.6466286839993725,
+    "F1": 0.319634703196347
+  },
+  "test_n": 327,
+  "support_n": 0,
+  "private_clients": 3,
+  "public_n": 1287,
+  "effort_valid": true,
+  "completed_unix": 1795516350.8664863,
+  "train_seconds": 13.842169523239136,
+  "last10_native_mean": {
+    "ROC_AUC": 0.7279114452798663,
+    "MCC": 0.2210564935564479,
+    "Recall": 0.8666666666666668,
+    "G_mean": 0.6241545868169619,
+    "F1": 0.3126043106073224
+  }
+}

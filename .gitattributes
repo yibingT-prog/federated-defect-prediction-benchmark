@@ -10,3 +10,6 @@ experiments/homogeneous/feddp-resource-20261116/** -text
 experiments/privacy/fedcpdp-native-20261120/** -text
 scripts/prepare_privacy_data.py -text
 scripts/verify_privacy_publication.py -text
+experiments/privacy/feddp-gaussian-extension-20261124/** -text
+scripts/prepare_feddp_gaussian_data.py -text
+scripts/verify_feddp_gaussian_publication.py -text

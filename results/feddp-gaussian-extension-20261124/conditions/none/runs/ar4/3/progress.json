@@ -1,0 +1,11 @@
+{
+  "round": 50,
+  "total": 50,
+  "updated_unix": 1795509252.0644853,
+  "identity": {
+    "fingerprint": "77878bf67f8fdec813e14900356e2edc2cb6a247c6f65ef32da46074b38e0a06",
+    "target": "ar4",
+    "seed": 3,
+    "rounds": 50
+  }
+}

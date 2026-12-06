@@ -1,0 +1,52 @@
+{
+  "experiment_type": "privacy_utility_tradeoff_extension",
+  "privacy_condition": "sigma_1p0",
+  "identity": {
+    "fingerprint": "94d9afbbcd42600350ede8577f97b210a7350f19a05fc3af6b12da2d140709d1",
+    "target": "ar6",
+    "seed": 9,
+    "rounds": 50
+  },
+  "method": "feddp",
+  "family": "SOFTLAB",
+  "target": "ar6",
+  "seed": 9,
+  "rounds": 50,
+  "threshold": 0.44999999999999996,
+  "metrics": {
+    "ROC_AUC": 0.42093023255813955,
+    "MCC": -0.08042921480381886,
+    "Recall": 0.2,
+    "G_mean": 0.3735436838188142,
+    "F1": 0.13636363636363635,
+    "CostEffect@5": 0.06666666666666667,
+    "Popt@5": 0.025215089324453932,
+    "CostEffect@10": 0.13333333333333333,
+    "Popt@10": 0.09958171605438641,
+    "CostEffect@20": 0.2,
+    "Popt@20": 0.1717863090548823,
+    "CostEffect@40": 0.4,
+    "Popt@40": 0.27062801037421275
+  },
+  "native_threshold_metrics": {
+    "ROC_AUC": 0.42093023255813955,
+    "MCC": -0.07205274998444754,
+    "Recall": 0.2,
+    "G_mean": 0.3766436845564772,
+    "F1": 0.13953488372093023
+  },
+  "test_n": 101,
+  "support_n": 0,
+  "private_clients": 3,
+  "public_n": 121,
+  "effort_valid": true,
+  "completed_unix": 1795524109.342539,
+  "train_seconds": 2.4436757564544678,
+  "last10_native_mean": {
+    "ROC_AUC": 0.4162790697674419,
+    "MCC": -0.06480688760015094,
+    "Recall": 0.3733333333333334,
+    "G_mean": 0.43021565671325784,
+    "F1": 0.1844975135371802
+  }
+}

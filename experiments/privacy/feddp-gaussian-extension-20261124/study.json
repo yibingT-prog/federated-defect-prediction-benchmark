@@ -1,0 +1,31 @@
+{
+  "conditions": [
+    "none",
+    "clip_only",
+    "sigma_0p1",
+    "sigma_0p25",
+    "sigma_0p5",
+    "sigma_1p0"
+  ],
+  "expected_runs": 1380,
+  "pilot_targets": [
+    "ar5",
+    "CM1"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 50,
+  "baseline_commit": "7aa2df37f6cf3830a0f001e6e1a93d88d22297d9",
+  "privacy_claim": "Update perturbation only; LHA weights and auxiliary statistics not protected",
+  "noise_rng": "SHA256(target, seed, round, client); independent numpy Generator, paired standard noise across nonzero conditions"
+}
